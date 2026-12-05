@@ -78,6 +78,8 @@
     "no-drill-blackout-for-renters": "sleep-environment",
     "white-noise-machine-without-light": "sleep-environment",
     "back-massager-for-first-responders-after-shift": "recovery",
-    "smart-ring-no-subscription-oura-alternative": "sleep-tracking-aids"
+    "smart-ring-no-subscription-oura-alternative": "sleep-tracking-aids",
+    "red-light-therapy-vs-sauna-blanket": "recovery",
+    "white-noise-machine-for-snoring-partner": "sleep-environment"
   }
 }

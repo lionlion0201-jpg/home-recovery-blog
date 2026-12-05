@@ -1,0 +1,51 @@
+[
+  {
+    "id": "2026-12-05-1",
+    "slug": "red-light-therapy-vs-massage-gun",
+    "query": "red light therapy vs massage gun",
+    "reason": "ページ全体 5.2位・表示73(11/04〜12/02)。検索語 'ring light vs massage gun'(表示22・4.0位)、'massage gun vs ring light'(表示20・4.6位)など、red light と massage gun を比べる語で上位。タイトルには既に 'Red Light Therapy vs Massage Gun' が入っているため変えず、説明文の冒頭にその語を出して一致度を上げる。本文には『どちらが良いか』に直接答える FAQ を足し、公開済みの cold-plunge-vs-red-light-therapy へのリンクを1つ足す。内容は記事内の既存記述のみ。前回の改善は10/17(ログ)で28日以上経過。表示100回未満のため効果は断定しない",
+    "changes": [
+      {
+        "file": "src/posts/red-light-therapy-vs-massage-gun.md",
+        "old": "description: \"Sore after workouts and torn between a red light panel and a massage gun? See how each works, what it can't do, and which to buy first.\"",
+        "new": "description: \"Red light therapy vs massage gun for sore muscles: see how each works, what neither can do, and which one to buy first.\""
+      },
+      {
+        "file": "src/posts/red-light-therapy-vs-massage-gun.md",
+        "old": "**Can I use a massage gun and red light therapy on the same day?**",
+        "new": "**Is red light therapy better than a massage gun for sore muscles?**\nNeither is better across the board, because they do different jobs. A massage gun is mechanical and immediate: you use it for a minute or two on a specific tight spot. A red light panel is session-based and builds over repeated use, so it suits general, lingering stiffness better than a single sore muscle. For most people with post-workout soreness, we'd start with the massage gun. If you're also weighing a cold-water option, our [cold plunge vs. red light therapy comparison]({{ '/posts/cold-plunge-vs-red-light-therapy/' | url }}) covers that pairing.\n\n**Can I use a massage gun and red light therapy on the same day?**"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-2",
+    "slug": "blackout-curtains-sleep-masks-for-day-sleepers",
+    "query": "blackout curtains vs sleep mask for day sleepers",
+    "reason": "ページ全体 15.4位・表示17(11/04〜12/02)。検索語は非表示のため推定(タイトルの主要語)。前回の改善は10/17(ログ)で28日以上経過。タイトルは既に語が入っているので変えず、説明文に 'vs.' と 'during the day' を入れて検索の言い回しに寄せる。『どちらが良いか』に直接答える FAQ を足し、公開済み(11/23)の sleep-mask-for-side-sleepers へのリンクを1つ足す。内容は記事内の既存記述のみ。表示100回未満のため効果は断定しない",
+    "changes": [
+      {
+        "file": "src/posts/blackout-curtains-sleep-masks-for-day-sleepers.md",
+        "old": "description: \"Sleeping by day after a night shift? Compare blackout curtains and contoured sleep masks on light blocking, cost, and portability.\"",
+        "new": "description: \"Blackout curtains vs. sleep masks for sleeping during the day: compare light blocking, edge leaks, cost, and portability after a night shift.\""
+      },
+      {
+        "file": "src/posts/blackout-curtains-sleep-masks-for-day-sleepers.md",
+        "old": "**Do blackout curtains block 100% of light?**",
+        "new": "**Are blackout curtains or a sleep mask better for sleeping during the day?**\nIf you sleep in your own bedroom most days, start with blackout curtains and seal the edges, because light leaking around the sides, top, and hem is where most setups fail. If you rent, travel, or share a room with someone who's awake, a contoured sleep mask is the faster and cheaper fix. Most day sleepers end up using both. If you sleep on your side, our guide to [sleep masks for side sleepers]({{ '/posts/sleep-mask-for-side-sleepers/' | url }}) covers which mask shapes tend to slip.\n\n**Do blackout curtains block 100% of light?**"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-05-3",
+    "slug": "compression-boots-for-nurses-full-leg-vs-calf",
+    "query": "compression boots for nurses",
+    "reason": "ページ全体 16.1位・表示7・クリック1(11/04〜12/02)。検索語は非表示のため推定(タイトルの主要語)。11/15公開で一度も改善していない。タイトル・説明文には既に語が入っているので変えず、買う前の疑問『nurses にとって価値があるか』に答える FAQ を1つ足す。内容は記事内の既存記述(マニュアルの用途表現・15分・Who Should Skip)のみで、効果は断定しない",
+    "changes": [
+      {
+        "file": "src/posts/compression-boots-for-nurses-full-leg-vs-calf.md",
+        "old": "**Are compression boots the same as compression socks?**",
+        "new": "**Are compression boots worth it for nurses?**\nIt depends on where your legs feel heavy and how much routine you'll keep up. These are home air massagers, and the manuals we read describe temporary relief of minor muscle aches and pains, not treatment of swelling or any condition. They make the most sense if your legs feel heavy after a shift and you can set aside at least 15 minutes with your legs stretched out. Check \"Who Should Skip Compression Boots or Ask a Doctor First\" before buying, and if one leg is swollen or painful, see a doctor instead.\n\n**Are compression boots the same as compression socks?**"
+      }
+    ]
+  }
+]
