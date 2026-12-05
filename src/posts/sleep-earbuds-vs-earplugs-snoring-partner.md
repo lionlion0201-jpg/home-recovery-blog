@@ -6,7 +6,7 @@ date: 2026-10-15
 tags: post
 publishAt: "2026-10-15T09:00:00+09:00"
 category: Sleep
-updated: 2026-10-17
+updated: 2026-12-05
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -210,6 +210,7 @@ Consider a different approach if any of these apply:
 - **You have an ear condition or a history of ear surgery.** Check with a healthcare professional before wearing earplugs or earbuds overnight.
 - **You don't want a phone in the bedroom or daily charging (sleep earbuds).** If either of those is a dealbreaker, reusable earplugs are the better fit.
 - **Snoring isn't the only thing keeping you both up.** If you and your partner also disagree about how warm the bed should be, see [our guide for couples with different sleep temperatures]({{ '/posts/couples-different-sleep-temperatures-dual-zone-bed/' | url }}).
+- **The noise comes from neighbors or the street, not your partner.** Voices through a wall, traffic, and footsteps from upstairs behave differently from snoring. Our guide to [white noise machines for apartment noise]({{ '/posts/white-noise-machine-for-apartment-noise/' | url }}) sorts them by type of sound and explains when earplugs are the better tool.
 
 ## FAQ
 

@@ -144,7 +144,7 @@ The manual is clear on two things. The IONIZER button turns the ionizer on or of
 
 There's a 1, 4, or 8-hour timer. Coway suggests washing the pre-filter every 2–4 weeks, replacing the deodorization filter about every 6 months and the HEPA filter about every year, based on 8 hours a day at the highest speed.
 
-At 16.8 × 18.3 × 9.6 inches, it needs more floor space than the Levoit. Coway has also released a newer Airmega Mighty2. When we checked Coway's U.S. online store on November 23, 2026, the AP-1512HH was still sold there; check that the listing you choose is new stock.
+At 16.8 × 18.3 × 9.6 inches, it needs more floor space than the Levoit. Coway has also released a newer Airmega Mighty2. When we checked Coway's U.S. online store on December 5, 2026, the AP-1512HH was still sold there; check that the listing you choose is new stock.
 
 **Who it may not suit:**
 
@@ -162,7 +162,7 @@ At 16.8 × 18.3 × 9.6 inches, it needs more floor space than the Levoit. Coway 
 
 **What it's for:** people who want one simple setting at bedtime instead of several button presses.
 
-The Blue Pure 311i Max offers fan settings 1, 2, 3, Auto, and Night. Blueair's documentation describes Night mode as the lowest fan speed with dimmed lights, so one choice at bedtime handles both fan and light. Check the current manual for how dark it gets. Blueair lists a noise range of 23–50 dB, without measurement conditions.
+The Blue Pure 311i Max offers fan settings 1, 2, 3, Auto, and Night. Blueair's manual describes Night mode as the lowest fan speed with "fully dimmed" lights, so one choice at bedtime handles both fan and light. The manual doesn't say whether the lights switch off completely. Blueair lists a noise range of 23–50 dB, without measurement conditions.
 
 We're leaving out some numbers on purpose. The CADR figures on Blueair's own pages didn't agree with each other when we checked, and neither did the room-size and filter-life figures. Check Blueair's current page for this exact model and compare its CADR with the EPA table above.
 

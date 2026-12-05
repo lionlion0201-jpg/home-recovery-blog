@@ -1,11 +1,14 @@
 ---
 layout: post.njk
 title: "Do Weighted Blankets Actually Help With Sleep and Anxiety?"
-description: "What the research says about weighted blankets, how to pick the right weight, and where they realistically help most."
+description: "Do weighted blankets help with sleep and anxiety? What the research says, how to pick the right weight, how to get used to one, and who should skip it."
 date: 2026-07-25
 tags: post
 category: Sleep
+updated: 2026-12-05
 ---
+
+*Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
 
 Weighted blankets are one of the few sleep-wellness products that graduated from "trendy" to "normal household item" without fading out — which usually means people keep using them after the novelty wears off.
 
@@ -26,6 +29,8 @@ The most common recommendation is choosing a blanket that's roughly 10% of your 
 
 Couples sharing a bed usually either size for the lighter partner or buy two individual blankets rather than one oversized one — a single heavy blanket sized for two people gets uncomfortably hot and hard to move under.
 
+A new blanket can feel heavier than expected for the first few nights. Bearaby, one weighted blanket maker, suggests choosing the weight based on your body weight and starting with shorter periods for the first few days while you get used to it. If you're shopping during a sale, our guide to [what to buy on sale for recovery and sleep]({{ '/posts/what-to-buy-on-sale-recovery-sleep/' | url }}) explains why it's worth working out your weight before prices change.
+
 ## Material matters more than most buyers expect
 
 - **Cotton/cooling weave**: Best for hot sleepers or warmer climates — breathable, less heat retention.
@@ -41,7 +46,7 @@ Couples sharing a bed usually either size for the lighter partner or buy two ind
 
 Weighted blankets tend to help most with general restlessness, racing thoughts at bedtime, and the "can't settle down" feeling after a stressful day. They're not a treatment for insomnia caused by an underlying medical condition, and they're not recommended for young children, or anyone with certain respiratory or circulatory conditions, without checking with a doctor first.
 
-If you're a hot sleeper, get the cooling-weave version or you'll likely stop using it within a month — that's the single most common reason people abandon weighted blankets, more than the weight itself.
+If you're a hot sleeper, consider the cooling-weave version: heavier blankets can hold more heat, and a blanket that leaves you too warm is easy to stop using. If heat from the mattress is part of the problem, our guide to [cooling mattress pads for hot flashes]({{ '/posts/cooling-mattress-pad-for-hot-flashes/' | url }}) compares options for what's under you.
 
 For a supplement-based approach to the same racing-thoughts-at-bedtime problem, see our comparison of [magnesium glycinate subscriptions for shift workers]({{ '/posts/magnesium-glycinate-sleep-shift-workers/' | url }}) — the two pair well together.
 

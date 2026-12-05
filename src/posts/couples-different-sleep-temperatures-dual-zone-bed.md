@@ -1,12 +1,12 @@
 ---
 layout: post.njk
-title: "Bedding for Couples When One Sleeps Hot: Dual-Zone Options"
-description: "One of you runs hot and the other cold? Compare two comforters, dual-control heated pads, and BedJet to find a setup for your bed."
+title: "Dual-Zone Bedding for Couples: Separate Settings for Each Side"
+description: "Dual-zone bedding for couples lets each side of the bed set its own warmth. Compare two comforters, dual-control heated pads, and BedJet with one unit per side."
 date: 2026-10-05
 tags: post
 publishAt: "2026-10-05T09:00:00+09:00"
 category: Sleep
-updated: 2026-10-17
+updated: 2026-12-05
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -53,6 +53,8 @@ On the thermostat side, many couples land on a middle-ground setting and then le
 ## Dual-Zone Bed Cooling and Heating: 4 Approaches Compared
 
 If no-cost adjustments don't fully solve it, these are the four main categories of dual-zone bed cooling and heating options. They differ a lot in what they can do, how much setup they take, and how much they cost.
+
+What makes bedding "dual-zone" is that each side of the bed gets its own setting. The simplest version, and the closest thing to a dual-zone comforter, is two separate comforters in different weights: nothing is heated or cooled, but each side chooses its own warmth. A dual-control heated pad has two heating zones and usually two controllers, so each partner sets their own side, though it only warms. BedJet works with one unit per side and can warm or move room-temperature air, while water-circulating pads can do both on many systems, with independent sides depending on the model.
 
 | Approach | Cools, Warms, or Both | Independent Sides? | Price Tier | Setup Effort | Noise | Care & Washing | Best For |
 |---|---|---|---|---|---|---|---|
@@ -183,6 +185,7 @@ None of these setups is the right fit for everyone. They may not be a good match
 - **Someone has reduced sensitivity to heat or difficulty using a controller.** Electric heated pads come with specific manufacturer warnings about who should use them and how. Read those carefully, and consider a non-electric option like the two-comforter method instead.
 - **Quiet is your top priority.** BedJet's fan makes audible sound. If either partner is a light sleeper who is bothered by sound, a heated pad or the two-comforter approach may be a better fit.
 - **You don't have room beside or under the bed.** BedJet needs floor space and hose clearance. Tight bedrooms or low bed frames can make placement difficult.
+- **It's mainly the colder partner's feet that feel cold.** A heated pad across their whole side may be more than they need. Our guide to [foot warmers for bed]({{ '/posts/foot-warmer-for-bed/' | url }}) compares an under-sheet warmer, a foot pad, and heated socks, including what each maker says about use during sleep.
 - **You want a uniform, hotel-style bed.** The Scandinavian method's two comforters change how the bed looks, and that matters to some people more than others.
 - **The real problem is the room, not the bed.** If the whole bedroom is too hot or too cold, it may be more effective to address the room temperature, insulation, or airflow first, then fine-tune each side of the bed afterward.
 

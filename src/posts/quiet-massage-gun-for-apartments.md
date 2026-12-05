@@ -74,9 +74,9 @@ So we treat a published range as one piece of information, not a ranking, and we
 
 | Model | Noise claim (as published) | Weight | Battery (as published) | Speeds | Attachments | Amplitude (if published) | Warranty | Price tier | Best for | May not suit |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Ekrin B37 | 35–55 dB | 2.2 lbs | Up to 8 hours; USB-C on the current version | 5, up to 3200 RPM | Check the listing for what's included | Not confirmed on the pages we could read | Lifetime warranty | Mid-range | People who want a full-size gun with a published noise range | People who find a heavier gun tiring to hold |
+| Ekrin B37 | 35–55 dB | 2.2 lbs | Up to 8 hours; USB-C on the current version | 5, up to 3200 RPM | 4: flat, bullet, round, fork (per Ekrin's Amazon listing) | Not confirmed on the pages we could read | Lifetime warranty | Mid-range | People who want a full-size gun with a published noise range | People who find a heavier gun tiring to hold |
 | Ekrin Bantam | 35–58 dB | 1.1 lbs | Up to 6 hours; USB-C | 3, up to 3200 RPM | 4 | Not confirmed on the pages we could read | Lifetime warranty | Mid-range | People who want a light, compact gun with a published range | People who want fine speed control |
-| Theragun Relief | No dB figure published; described as "whisper-quiet" | 1.37 lbs | Around 120 minutes; USB-C | 3 (low, medium, high), one button | 3: Standard Ball, Dampener, Thumb | 10mm | Check the current listing | Mid-range | People who want a gentler stroke and simple controls | People who want to compare published numbers |
+| Theragun Relief | No dB figure published; described as "whisper-quiet" | 1.37 lbs | Around 120 minutes; USB-C | 3 (low, medium, high), one button | 3: Standard Ball, Dampener, Thumb | 10mm | 1-year limited warranty | Mid-range | People who want a gentler stroke and simple controls | People who want to compare published numbers |
 
 The "Noise claim" column repeats each manufacturer's own wording. The decibel figures are Ekrin's published ranges, and Ekrin doesn't state the measurement conditions, so they can't be compared directly with any other brand. A model without a published figure isn't necessarily louder. Price tiers are relative and may change, so check the current listing.
 
@@ -97,14 +97,14 @@ Two of the three picks come from Ekrin because, among the brands we checked, it 
 
 Ekrin lists the B37 at 35–55 dB. That's the lowest upper figure among the models in this guide, but keep the limits in mind: the measurement conditions aren't stated, so the range tells you more about how Ekrin describes this model against its own Bantam than about how it compares with other brands.
 
-The B37 has the longest listed battery of the three, at up to 8 hours. The current version charges over USB-C, while Ekrin's support pages note that earlier B37 units used a round barrel charger, so check which version a listing is selling. It has 5 speeds up to 3200 RPM, which gives you more room to find a low setting that feels comfortable. Ekrin offers a lifetime warranty. For the attachments, carrying case, and auto shut-off details, check the current listing.
+The B37 has the longest listed battery of the three, at up to 8 hours. The current version charges over USB-C, while Ekrin's support pages note that earlier B37 units used a round barrel charger, so check which version a listing is selling. It has 5 speeds up to 3200 RPM, which gives you more room to find a low setting that feels comfortable. Ekrin's Amazon listing shows 4 attachments: flat, bullet, round, and fork. The listing describes the round head as low-impact silicone for sore and sensitive areas. Ekrin offers a lifetime warranty. For the carrying case and auto shut-off details, check the current listing.
 
 The trade-off is weight. At 2.2 lbs, it's the heaviest of the three, roughly twice the Bantam, which may matter if you use it on your own shoulders.
 
 **Who it may not suit:**
 
 - People who find a heavier device tiring to hold, especially overhead.
-- Anyone who specifically wants a soft, cushioned attachment. We couldn't confirm one is included, so check the listing.
+- Anyone who specifically wants a soft, cushioned attachment. Ekrin's listing describes the round head as low-impact silicone for sore and sensitive areas, but doesn't say how soft it feels, so check the listing.
 - People who want to know exactly how the decibel range was measured. Ekrin doesn't say.
 - Anyone in an upstairs unit whose main worry is vibration through the floor. A published decibel range doesn't describe that.
 
@@ -126,7 +126,7 @@ It has 3 speeds up to 3200 RPM, 4 attachments, a battery listed at up to 6 hours
 - People who want fine control over speed. There are 3 settings rather than 5.
 - Anyone who pays close attention to the upper decibel figure. It's listed slightly higher than the B37's.
 - People who prefer a full-size gun for larger areas such as the thighs.
-- Anyone who wants a soft, cushioned head. As with the B37, we couldn't confirm one is included, so check the listing.
+- Anyone who wants a soft, cushioned head. We couldn't confirm the Bantam includes one, so check the listing.
 
 <div class="cta-box">
 <p><strong>Ekrin Bantam</strong> — 1.1 lbs, a published 35–58 dB range, 3 speeds, and a lifetime warranty.</p>

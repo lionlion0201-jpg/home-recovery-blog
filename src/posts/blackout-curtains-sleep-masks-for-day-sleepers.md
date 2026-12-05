@@ -1,12 +1,12 @@
 ---
 layout: post.njk
 title: "Blackout Curtains vs. Sleep Masks for Day Sleepers"
-description: "Sleeping by day after a night shift? Compare blackout curtains and contoured sleep masks on light blocking, cost, and portability."
+description: "Blackout curtains vs. sleep masks for sleeping during the day: compare light blocking, edge leaks, cost, and portability after a night shift."
 date: 2026-09-25
 tags: post
 publishAt: "2026-09-25T09:00:00+09:00"
 category: Sleep
-updated: 2026-11-03
+updated: 2026-12-05
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -149,6 +149,9 @@ If your sleep disruption is mainly about noise, temperature, or an inconsistent 
 For most day sleepers, the combination beats either product alone: blackout curtains handle the room, and a contoured mask covers the gaps curtains can't — the crack under the door, the neighbor's porch light, or a hotel room during travel. If you're already managing an irregular schedule with other tools, our guide to [magnesium glycinate for shift worker sleep]({{ '/posts/magnesium-glycinate-sleep-shift-workers/' | url }}) covers a complementary, non-environmental option, and [our look at weighted blankets]({{ '/posts/weighted-blankets-sleep-anxiety/' | url }}) is worth pairing with either if racing thoughts are part of what's keeping you up between shifts. And if daytime noise — traffic, deliveries, a household that's awake while you're not — wakes you as often as light does, our [comparison of noise machines for light sleepers]({{ '/posts/white-noise-machines-vs-sound-machines-light-sleepers/' | url }}) covers the sound side of a daytime sleep setup.
 
 ## FAQ
+
+**Are blackout curtains or a sleep mask better for sleeping during the day?**
+If you sleep in your own bedroom most days, start with blackout curtains and seal the edges, because light leaking around the sides, top, and hem is where most setups fail. If you rent, travel, or share a room with someone who's awake, a contoured sleep mask is the faster and cheaper fix. Most day sleepers end up using both. If you sleep on your side, our guide to [sleep masks for side sleepers]({{ '/posts/sleep-mask-for-side-sleepers/' | url }}) covers which mask shapes tend to slip.
 
 **Do blackout curtains block 100% of light?**
 The fabric on many blackout curtains blocks nearly all light that hits it, but the room as a whole rarely gets fully dark without dealing with the gaps at the sides, top, and bottom. That's why a mask is a common backup even in a well-curtained room.

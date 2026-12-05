@@ -1,12 +1,12 @@
 ---
 layout: post.njk
-title: "Shiatsu Back Massager for Office Chairs: 3 Heated Types"
-description: "Shopping for a shiatsu back massager for office chair use? We compare 3 heated designs (Snailax SL-233, SL-256, Zyllion ZMA-13) and how to check chair fit."
+title: "Back Massage Cushion for Office Chairs: 3 Shiatsu Picks"
+description: "Which back massage cushion works on an office chair? We compare 3 heated shiatsu designs (Snailax SL-233, SL-256, Zyllion ZMA-13) and how to check chair fit."
 date: 2026-10-22
 tags: post
 publishAt: "2026-10-22T09:00:00+09:00"
 category: Recovery
-updated: 2026-11-01
+updated: 2026-12-05
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -85,6 +85,8 @@ Here's how the three designs line up. Price tiers are relative and reflect the t
 ## Office Chair Fit Check Before You Buy
 
 Fit often matters more than features, so look at the chair you'll actually use first.
+
+So which back massage cushion works well on an office chair? It depends mostly on the chair. A seated back massager that covers the whole backrest, like the full-back and neck-to-back cushions below, needs a backrest tall and firm enough for its straps to hold it upright. A lumbar pillow with a chair strap, such as the Zyllion ZMA-13, is the most forgiving fit. If you're choosing for a shared office or an employee wellness setup where one massager may move between chairs, run the checks below on each chair it will be used on.
 
 ### Chair Back Height, Armrests, and Mesh Backs
 

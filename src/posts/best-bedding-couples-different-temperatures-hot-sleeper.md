@@ -1,12 +1,12 @@
 ---
 layout: post.njk
-title: "Best Bedding for Couples With Different Temperatures"
-description: "The best bedding for couples with different temperatures cools only the hot sleeper's side. Compare a cooling blanket, Twin XL topper, and half-size Chilipad."
+title: "Cooling Topper for Couples Who Sleep at Different Temperatures"
+description: "Looking for a cooling topper for couples who sleep at different temperatures? Compare a Twin XL topper, a half-size Chilipad, and a one-side cooling blanket."
 date: 2026-10-18
 tags: post
 publishAt: "2026-10-18T09:00:00+09:00"
 category: Sleep
-updated: 2026-10-25
+updated: 2026-12-05
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -178,6 +178,7 @@ Because the system can also warm, it may suit a partner who later wants their ow
 A space heater is often the colder partner's go-to in winter, and it can make the hot sleeper's night harder. A few adjustments may help:
 
 - **Place the heater on your partner's side** and angle it toward them, not across the bed.
+- **If it's mostly your partner's feet that feel cold,** heating the whole room may be more than they need. Our guide to [foot warmers for bed]({{ '/posts/foot-warmer-for-bed/' | url }}) compares an under-sheet warmer, a foot pad, and heated socks.
 - **Follow the heater's safety instructions** on clearance from bedding, curtains, and furniture. Our guide to [quiet space heaters for the bedroom]({{ '/posts/quiet-space-heaters-bedroom-light-sleepers/' | url }}) covers safety features and placement in more detail.
 - **Add a small fan pointed only at your side.** A compact fan aimed at you, not across the bed, may help offset some of the heat. If you like the steady sound, it can double as masking noise; our [white noise machine comparison]({{ '/posts/white-noise-machines-vs-sound-machines-light-sleepers/' | url }}) explains how that works.
 - **Watch for dry air.** Running a heater through the night can make the air feel dry, which some people notice in their throat or skin by morning. If that's part of the picture, see [our quiet bedroom humidifier guide]({{ '/posts/best-quiet-bedroom-humidifiers-for-fall/' | url }}).
@@ -206,6 +207,10 @@ One-sided cooling bedding may not be the right answer if:
 - **You're thinking of a weighted blanket for comfort.** Heavier blankets can hold more heat, often the opposite of what a hot sleeper needs. See our [weighted blanket guide]({{ '/posts/weighted-blankets-sleep-anxiety/' | url }}) if you're weighing one anyway.
 
 ## FAQ
+
+### What's the Best Cooling Topper for a Couple Who Sleep at Different Temperatures?
+
+It depends mostly on your mattress size. On a king or split king, a Twin XL cooling topper like the ViscoSoft Active Cooling can sit on the hot sleeper's half without crossing onto the other side. On a queen, a Twin XL topper extends past the middle, so a half-size active cooling pad such as a Half Queen Sleepme Chilipad is designed to stay on one side. A topper sized for the whole bed covers your partner's side too. If one of you wants cooling and the other wants warming, with separate settings for each side, our [dual-zone bed guide for couples]({{ '/posts/couples-different-sleep-temperatures-dual-zone-bed/' | url }}) compares setups built for that.
 
 ### What Bedding Keeps Both Partners Comfortable If One Sleeps Hot?
 

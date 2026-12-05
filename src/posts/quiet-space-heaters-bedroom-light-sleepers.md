@@ -6,7 +6,7 @@ date: 2026-10-13
 tags: post
 publishAt: "2026-10-13T09:00:00+09:00"
 category: Sleep
-updated: 2026-10-17
+updated: 2026-12-05
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice. Your heater's manufacturer instructions take priority over anything in this article when it comes to safe use.*
@@ -202,6 +202,7 @@ A tip-over switch is designed to cut power if the heater is knocked over or tilt
 A quiet heater can make a cold bedroom much more comfortable, but it isn't the right tool for every situation. It may not be a good fit if any of these apply:
 
 - **Only your side of the bed feels cold.** If you run cold and your partner runs warm, heating the whole room may make one of you uncomfortable. A dual-control heated mattress pad or other split-temperature setup may make more sense. See our guide to [dual-zone bed options for couples, including dual-control heated pads]({{ '/posts/couples-different-sleep-temperatures-dual-zone-bed/' | url }}).
+- **It's mainly your feet that feel cold in bed.** Heating the whole room may be more than you need. Our guide to [foot warmers for bed]({{ '/posts/foot-warmer-for-bed/' | url }}) compares an under-sheet warmer, a foot pad, and heated socks, including what each maker says about use during sleep.
 - **Heated air leaves your throat or nose feeling dry.** Warmer air often feels drier, and some people notice that more than others. Using a humidifier alongside the heater is one option to consider; our guide to [quiet bedroom humidifiers]({{ '/posts/best-quiet-bedroom-humidifiers-for-fall/' | url }}) compares a few. If dryness or irritation persists, talk to a healthcare professional.
 - **You don't have a suitable spot.** If you can't place the heater on a hard, level floor, within cord reach of a wall outlet, with the manual's clearance from your bed, curtains, and other flammable items, a portable heater isn't a good fit for that room.
 - **You'd only use it running all night.** If the only way a heater works for you is left on unattended through the night, and you can't switch to pre-warming or a timer, the general safety guidance above doesn't line up with how you'd use it.

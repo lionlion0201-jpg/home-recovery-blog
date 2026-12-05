@@ -6,6 +6,7 @@ date: 2026-11-06
 tags: post
 publishAt: "2026-11-06T09:00:00+09:00"
 category: Sleep
+updated: 2026-12-05
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -174,7 +175,7 @@ We also looked at these, based on manufacturer specifications and published prod
 - **People who need a little light at night.** If you get up and need to see the floor, a machine with no light gives you nothing to see by. A separate night light, or a machine with a night light you control, may suit you better.
 - **Parents sharing a room with a small child.** A dark room can make checking on a child at night harder. A machine with a night light you can switch on and off may fit better.
 - **People who want to take it on the road.** The two Dohm machines plug into a 120V outlet. For travel options, see our [portable white noise machine guide]({{ '/posts/portable-white-noise-machine-athletes-hotel/' | url }}).
-- **People bothered more by sound than by light.** If the real problem is the machine's sound, or noise it isn't covering, the light is a side issue. Our [noise machine comparison]({{ '/posts/white-noise-machines-vs-sound-machines-light-sleepers/' | url }}) is the better place to start.
+- **People bothered more by sound than by light.** If the real problem is the machine's sound, or noise it isn't covering, the light is a side issue. Our [noise machine comparison]({{ '/posts/white-noise-machines-vs-sound-machines-light-sleepers/' | url }}) is the better place to start. {% whenPublished "white-noise-machine-for-apartment-noise" %}If the noise you're trying to cover comes from neighbors, traffic, or the floor above, our guide to [white noise machines for apartment noise]({{ '/posts/white-noise-machine-for-apartment-noise/' | url }}) sorts it by type of sound.{% endwhenPublished %}
 - **Anyone whose sleep trouble keeps going.** A darker room is one small variable. If you keep having trouble sleeping for weeks, talk to a doctor.
 
 ## FAQ

@@ -58,13 +58,13 @@ Read any of these as a trend over weeks, not a verdict on a single night.
 
 ### If You Share the Bed
 
-Both types are built around one sleeper. One Withings pad covers one person, so two people need two pads. Google says the Nest Hub tracks the person closest to the display, and that other people or pets nearby can affect the data.
+Both types are built around one sleeper. Withings says one pad tracks one person, so two people need two pads. Google says the Nest Hub tracks the person closest to the display, and that other people or pets nearby can affect the data.
 
 If the real problem in your bed is a partner's snoring rather than your own sleep data, our guide to [sleep earbuds vs. earplugs for a snoring partner]({{ '/posts/sleep-earbuds-vs-earplugs-snoring-partner/' | url }}) may help more than a tracker.
 
 ### If You Have an Airbed, Waterbed, or Adjustable Base
 
-Withings says its sleep pad works with spring, latex, foam and memory foam mattresses, and that it was tested on mattresses roughly 4 to 15 inches thick. It does not recommend waterbeds, airbeds or mattresses that vibrate. On slatted frames, Withings suggests putting a flat board, even a piece of cardboard, under the pad. We couldn't find an official statement about adjustable bases, so if you have one, check with Withings before you buy.
+Withings says its sleep pad works with spring, latex, foam and memory foam mattresses, and that it was tested on mattresses roughly 4 to 15 inches thick. It does not recommend waterbeds, airbeds or mattresses that vibrate. On slatted frames, Withings suggests putting a flat board, even a piece of cardboard, under the pad. For beds that can be raised, Withings says Sleep can be used, but notes there's a risk the pad may slip a bit over time.
 
 A bedside sensor doesn't depend on the mattress, so it's simpler for unusual beds.
 
@@ -76,11 +76,11 @@ A pad disappears under the mattress. Bedside sensors don't: the Nest Hub has a s
 
 | Product | Type | Where it goes | What the maker says it tracks | Subscription for core tracking | Phone & app | Power | People per device | Bed or room limits | Price tier | Best for | May not suit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Withings Sleep (U.S.) | Under-mattress pad | Under the mattress | Sleep stages, Sleep Score, heart rate during sleep, snoring, breathing disturbances | Not required; Withings+ is optional | iOS 16+ / Android 12+; Withings app | Plugged into an outlet | One | Not for waterbeds or airbeds; tested on mattresses about 4–15 in. thick | Mid-range | People who want nothing on the nightstand | Airbed owners, frequent travelers |
+| Withings Sleep (U.S.) | Under-mattress pad | Under the mattress | Sleep stages, Sleep Score, heart rate during sleep, snoring, breathing disturbances | Not required; Withings+ is optional | iOS or Android (check the current minimum version); Withings app | Plugged into an outlet | One | Not for waterbeds or airbeds; tested on mattresses about 4–15 in. thick | Mid-range | People who want nothing on the nightstand | Airbed owners, frequent travelers |
 | Sleepal AI Lamp | Bedside lamp with radar | Nightstand | Time to fall asleep, sleep stages, sleep position, snoring, bedroom temperature, humidity, sound and light | Not required; AI+ is optional | iOS 16.4+ / Android 7.0+; Sleepal app | Power adapter | Check with the maker | Needs a spot by the bed; 2.4 or 5 GHz Wi-Fi | Premium | People who want a lamp, wake-up light and tracker in one | Anyone who wants a long track record |
 | Google Nest Hub (2nd gen), conditional | Smart display with radar | Nightstand | Sleep timing and duration, breathing, coughing and snoring | Sleep Sensing is a no-extra-cost preview | Google Home and Google Fit apps; personal Google account | Plugged in | One (closest person) | Needs calibration to where you sleep | Budget | People who already own one | Anyone who can't find it in stock |
 
-Specs and subscription terms are manufacturer claims and may change; check the product page before buying. The Nest Hub row is included for comparison only: at the time of writing, Google's U.S. store listed every color as out of stock.
+Specs and subscription terms are manufacturer claims and may change; check the product page before buying. The Nest Hub row is included for comparison only: when we checked on December 5, 2026, Google's U.S. store listed the Nest Hub (2nd gen) as out of stock in all four colors.
 
 <div class="cta-box">
 <p><strong>Non-wearable sleep trackers</strong>: an under-mattress pad that stays out of sight, or a bedside lamp that also tracks sleep.</p>
@@ -99,7 +99,7 @@ Our two main picks are Withings Sleep and the Sleepal AI Lamp. The Google Nest H
 
 Withings Sleep is a thin pad that goes under your mattress, or between the mattress and a topper; if you can feel it, Withings suggests moving it between the mattress and the bed frame. Outside the U.S., a similar product is sold as "Sleep Analyzer," and the two don't have the same features.
 
-The pad runs on a power adapter and stays plugged into an outlet. Setup needs Wi-Fi, and Withings lists iOS 16 or later and Android 12 or later. One pad covers one person.
+The pad runs on a power adapter and stays plugged into an outlet. Setup needs Wi-Fi and the Withings app on iOS or Android. Withings' pages don't all list the same minimum versions (its U.S. support page says iOS 16 or later and Android 12 or later), so check the current requirement for your phone. One pad covers one person.
 
 According to Withings, the pad tracks sleep stages, gives a Sleep Score, and records heart rate during sleep and snoring. It also reports breathing disturbances, but only under two conditions Withings spells out: you need at least five hours of sleep, and the pad's audio sensor has to be turned on.
 
@@ -135,9 +135,9 @@ The Sleepal AI Lamp is a newer product, shown at CES 2026. Sleepal says it uses 
 
 On sleep, Sleepal lists time to fall asleep, sleep stages, sleep position and snoring. It also records the bedroom itself: temperature, humidity, sound and light. As a lamp, it dims and can wake you with light and sound. If the wake-up light is the part that appeals most, our [sunrise alarm clock comparison]({{ '/posts/sunrise-alarm-clocks-wake-up-light-comparison/' | url }}) covers devices built mainly for that.
 
-Sleepal lists Apple Health and Google Health Connect support, plus Matter for Apple Home and Google Home. It uses 2.4 GHz or 5 GHz Wi-Fi and lists iOS 16.4+ and Android 7.0+. Its site links to the App Store and Google Play, and also offers an Android APK download.
+Sleepal lists Apple Health and Google Health Connect support (its plan comparison places health-app integration under AI+), plus Matter for Apple Home and Google Home. It uses 2.4 GHz or 5 GHz Wi-Fi and lists iOS 16.4+ and Android 7.0+. Its site links to the App Store and Google Play, and also offers an Android APK download.
 
-**Subscription.** Sleepal says the lamp works without a subscription. Its AI+ tier is optional, and the site mentions a subscription period included with purchase without making clear which tier it covers. Check the current terms, since they may change.
+**Subscription.** Sleepal says the lamp works without a subscription. Its AI+ tier is optional. On Sleepal's own store, a lamp purchase comes with a one-year AI+ free trial; check whether the same applies where you buy, and check the current terms, since they may change.
 
 Sleepal publishes its own accuracy figures; we don't repeat them, because they come from the company rather than an independent source. Because the product is new, there isn't much long-term owner feedback yet, so read recent reviews and the return policy first.
 
@@ -157,9 +157,9 @@ Sleepal publishes its own accuracy figures; we don't repeat them, because they c
 
 **What it's for:** people who already have a Nest Hub (2nd gen), or who find a new one in stock, and want a camera-free bedside tracker.
 
-At the time of writing, Google's U.S. store listed the Nest Hub (2nd gen) as out of stock in every color. We didn't find a discontinuation notice, and stock can change, but we can't make it a main pick while it's hard to buy new. Google also still calls Sleep Sensing a "preview" at no extra cost and has said it may become part of a paid Fitbit or Google Health plan, without a date. And Google has said it will invite Google Fit users, where the data shows up, to move their data into the new Google Health app.
+When we checked on December 5, 2026, Google's U.S. store listed the Nest Hub (2nd gen) as out of stock in all four colors. We didn't find a discontinuation notice, and stock can change, but we can't make it a main pick while it's hard to buy new. As of that date, Google also still calls Sleep Sensing a "preview" at no extra cost and has said it may become part of a paid Fitbit or Google Health plan, without a date. And Google has said it will invite Google Fit users, where the data shows up, to move their data into the new Google Health app.
 
-If you buy one, check that it's a new 2nd gen unit; Sleep Sensing doesn't work on the 1st gen Nest Hub or the Nest Hub Max.
+If you buy one, check that it's a 2nd gen unit; Google says Sleep Sensing is only available on the Nest Hub (2nd gen) and doesn't work with the 1st gen Nest Hub or the Nest Hub Max.
 
 You calibrate the Hub to where you sleep. Google says it tracks sleep timing, duration, breathing and sounds such as coughing and snoring, for the one person closest to the display. Setup needs the Google Home and Google Fit apps and a personal Google account (not Workspace). Google says Sleep Sensing isn't intended to diagnose or treat any disease or condition.
 
@@ -169,8 +169,6 @@ You calibrate the Hub to where you sleep. Google says it tracks sleep timing, du
 - Anyone who doesn't want a screen by the bed.
 - Couples who both want to be tracked.
 - Owners of a 1st gen Nest Hub or a Nest Hub Max, which don't support Sleep Sensing.
-
-If you've found it in stock, you can <a href="https://www.amazon.com/s?k=Google+Nest+Hub+2nd+Gen&amp;tag=quietrecover-20" rel="nofollow sponsored" target="_blank">check Nest Hub (2nd gen) listings on Amazon</a>.
 
 ## Others We Looked At
 
