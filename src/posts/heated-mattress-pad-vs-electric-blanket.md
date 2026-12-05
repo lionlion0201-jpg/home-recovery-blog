@@ -29,7 +29,7 @@ This guide is for one sleeper. If you share a bed and want separate settings, se
 - **You want warmth on the couch too, or only before bed:** an electric blanket may suit you. Keep it to the bed and couch; Sunbeam's manual warns against using some heated products, such as throws, in rocking chairs or recliners.
 - **You have trouble feeling heat on your skin, or can't easily work the controller:** neither one may be for you. Read "Who Shouldn't Use a Heated Mattress Pad or Electric Blanket" below first.
 
-Sunbeam, which makes both, frames the difference on its comparison page as the direction the heat comes from: the pad stays in one place and warms the bed from below through the night. That's marketing, not a safety promise, but it's a useful starting point.
+A simple way to frame the difference is the direction the heat comes from: a pad stays in one place and warms the bed from below, while a blanket warms you from above. It's a useful starting point, not a safety rule.
 
 ## Where the Heat Comes From, and Why It Matters
 
@@ -92,7 +92,7 @@ We'll stick to what the manuals and safety organizations put in writing.
 | Sunbeam (pad and blanket) | The heated bedding manual we read doesn't say not to use it while sleeping, and doesn't say you can. It describes the auto-off as an energy-saving feature | 10 hours; some models let you disable the auto-off |
 | Serta Plush Heated Blanket | We couldn't get the manual. The product page lists the timer only | 1 to 12 hours, selectable |
 
-**Sunbeam.** The manual we read is Sunbeam's general heated bedding manual (blankets, pads, and throws), not one for a specific model. It has no line saying not to use the products while sleeping, and no line saying overnight use is fine. It says the auto-off switches a blanket or pad off after 10 hours of continuous use, to save energy, not as a safety feature. It tells you to switch the product off when not in use, and notes some models let you disable the auto-off (the display shows "StayOn"). Sunbeam's comparison page describes the pad as warming you through the night, so the maker expects overnight use. Your own manual comes first.
+**Sunbeam.** The manual we read is Sunbeam's general heated bedding manual (blankets, pads, and throws), not one for a specific model. It has no line saying not to use the products while sleeping, and no line saying overnight use is fine. It says the auto-off switches a blanket or pad off after 10 hours of continuous use, to save energy, not as a safety feature. It tells you to switch the product off when not in use, and notes some models let you disable the auto-off (the display shows "StayOn"). Your own manual comes first.
 
 **Serta.** We couldn't find the manual. The product page confirms the 1-to-12-hour timer. Read the manual that comes with it before deciding how to use it overnight.
 
@@ -199,7 +199,7 @@ Sunbeam's heated bedding manual says its products should not be used by, or for:
 - People with poor circulation or reduced ability to feel heat
 - People who can't understand the instructions or operate the controller
 
-UL likewise doesn't recommend electric blankets for infants, young children, or anyone who is paralyzed or can't understand how to operate them safely.
+A UL article likewise says electric blankets aren't recommended for infants, young children, or anyone who is paralyzed or can't understand how to operate them safely.
 
 A few more points from the manual:
 

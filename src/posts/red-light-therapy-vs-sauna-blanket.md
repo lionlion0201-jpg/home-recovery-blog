@@ -19,7 +19,7 @@ Both take up space in your home and time in your day. A session isn't a two-minu
 This guide on red light therapy vs. sauna blanket doesn't spend long on the science. Plenty of articles already argue about mechanisms. Instead, we compare what a single session really looks like: setup, cleanup, where the device lives, what time of day it fits, and what to check for safety. Those everyday details often decide whether a recovery tool gets used for months or ends up in a closet.
 
 <div class="cta-box">
-<p><strong>Quick answer:</strong> If you want the least setup and cleanup, and you don't need to feel warm, a red light panel is usually the easier habit to keep. If the feeling of deep warmth is the point, and you have a bed or floor to lie on and don't mind dealing with sweat, a sauna blanket may suit you better. If you have a heart or blood pressure condition, are pregnant, or take medicine that makes you sensitive to light, read "Who Should Skip Each One" before choosing.</p>
+<p><strong>Quick answer:</strong> If you want the least setup and cleanup, and you don't need to feel warm, a red light panel is usually the easier habit to keep. If the feeling of deep warmth is the point, and you have floor space to lie on (check the manual before using it on a bed) and don't mind dealing with sweat, a sauna blanket may suit you better. If you have a heart or blood pressure condition, are pregnant, or take medicine that makes you sensitive to light, read "Who Should Skip Each One" before choosing.</p>
 <p><a href="#red-light-therapy-vs-sauna-blanket-at-a-glance">Jump to the comparison table</a></p>
 </div>
 
@@ -29,7 +29,7 @@ This guide on red light therapy vs. sauna blanket doesn't spend long on the scie
 |---|---|---|
 | What reaches your body | Heat; you warm up and sweat | Red and near-infrared light; little to no warmth |
 | Session length | Follow the manual; usually longer, plus time to warm up and cool down | Follow the manual and built-in timer; often shorter |
-| Where it lives | Folded in a closet; used on a bed or floor | Mounted on a wall or door, or on a stand |
+| Where it lives | Folded in a closet; used on a floor or mat the manual allows | Mounted on a wall or door, or on a stand |
 | Setup effort | Unroll, plug in, preheat, get in | Switch on, stand or sit at the right distance |
 | Cleanup effort | Wipe down sweat, let it air out, fold it away | Little to none; wipe the surface now and then |
 | Ongoing needs | Towels or a liner, a change of clothes, water to drink | Eye protection as the manual advises |
@@ -60,7 +60,7 @@ This is where the two differ most, and it's the part buyers tend to underestimat
 
 A typical sauna blanket session goes something like this:
 
-1. Take the blanket out and unroll it on a bed, couch, or yoga mat, near an outlet.
+1. Take the blanket out and unroll it on a surface the manual allows, such as a yoga mat, near an outlet. Some manuals rule out certain beds and couches, such as memory foam, so check yours before using it on a bed.
 2. Plug it in and let it preheat, following the manual.
 3. Change into clothes you don't mind sweating in. Many makers recommend long sleeves and long pants so your skin isn't pressed directly against the inner lining.
 4. Get in, close it up, and lie still for the session.
@@ -108,7 +108,7 @@ We won't quote specific temperatures or distances here, because they vary by mod
 - **Don't fall asleep in it.** Heat plus drowsiness is a risky mix. Set a timer and stay alert.
 - **Folds and creases.** Follow the manual on how to fold and store it, and check it for damage before each use.
 - **Fluids and alcohol.** Drink water, and don't use it after drinking alcohol. Get out if you feel dizzy, faint, or unwell.
-- **Medical devices and implants.** Some manuals have warnings for people with pacemakers or other implanted devices. Read them first, and ask your doctor.
+- **Medical devices and implants.** HigherDOSE's manual for its V3 blanket, for example, says not to use it without your doctor's approval if you use a heart defibrillator or other implantable device, have metal or other body implants (including breast implants), or are pregnant or breastfeeding. Warnings differ by brand and version, so read your own manual first, and ask your doctor.
 
 ### Red light panel
 
@@ -119,26 +119,26 @@ We won't quote specific temperatures or distances here, because they vary by mod
 
 ## Our Shortlist: One Sauna Blanket and Two Red Light Panels
 
-This is a research-based shortlist, not the result of hands-on testing. We chose one well-known sauna blanket and two red light panels at different price tiers, and we describe them in terms of setup, cleanup, space, and safety, the points this article is about. Specs change between versions, so confirm the details on the current listing.
+This is a research-based shortlist, not the result of hands-on testing. We chose one sauna blanket and two red light panels at different price tiers, and we describe them in terms of setup, cleanup, space, and safety, the points this article is about. Specs change between versions, so confirm the details on the current listing.
 
 ### Best Sauna Blanket to Start With: HigherDOSE Infrared Sauna Blanket (premium)
 
 **What it's for:** a heat-based wind-down session when you have time to lie down.
 
-HigherDOSE sells its Infrared Sauna Blanket through its own website and through other retailers. It's a premium option. Like other blankets, it folds for storage and needs no plumbing or permanent spot, just a surface to lie on and an outlet nearby.
+HigherDOSE sells its Infrared Sauna Blanket through its own website and through other retailers, including Amazon. It's a premium option. Like other blankets, it folds for storage and needs no plumbing or permanent spot, just a surface to lie on and an outlet nearby.
 
 What to know before buying, in terms of daily use:
 
 - **Setup:** unroll, plug in, preheat, and get in. Plan for the preheat time and a change of clothes.
 - **Cleanup:** the inside needs wiping after sessions. Follow the maker's care instructions for the lining.
 - **Space:** it stores folded, but it's bulkier than a regular blanket.
-- **Where to buy:** an Amazon listing may or may not be available. Check that any listing you find comes from an authorized seller.
+- **Where to buy:** it's listed on Amazon, where more than one version may appear. Check the model name on the listing, and check that the seller is HigherDOSE itself or an authorized seller.
 
 **Who it may not suit:** people who dislike sweating or the cleanup that follows, people who want something they can use in a few spare minutes, and anyone in the "Who Should Skip Each One" section below.
 
 <div class="cta-box">
 <p><strong>HigherDOSE Infrared Sauna Blanket</strong> — a premium sauna blanket for a heat-based wind-down at home, with no plumbing or permanent spot needed.</p>
-<a href="https://www.amazon.com/s?k=HigherDOSE+Infrared+Sauna+Blanket&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">Check Amazon listings for HigherDOSE</a>
+<a href="https://www.amazon.com/s?k=HigherDOSE+Infrared+Sauna+Blanket&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">Check HigherDOSE on Amazon</a>
 </div>
 
 ### Budget Red Light Panel: Hooga HG300 (budget to mid-range)
@@ -183,7 +183,7 @@ The PlatinumLED BioMax 300 is a mid-range panel from PlatinumLED's BIOMAX series
 |---|---|---|---|
 | Type | Sauna blanket | Compact red light panel | Mid-size red light panel |
 | Price tier | premium | budget to mid-range | mid-range |
-| Where it lives | Folded in a closet; used on a bed or floor | Shelf, desk, or stand | Wall, door, or stand |
+| Where it lives | Folded in a closet; used on a surface the manual allows, such as a yoga mat | Shelf, desk, or stand | Wall, door, or stand |
 | Setup effort | Higher: unroll, preheat, change clothes | Low | Low once mounted |
 | Cleanup effort | Higher: wipe down, air out, fold | Minimal | Minimal |
 | Care | Wipe the lining per the maker's instructions | Wipe the surface | Wipe the surface |
@@ -206,7 +206,7 @@ Still deciding between a sauna blanket or red light panel for recovery? Run thro
 ### Choose a sauna blanket first if...
 
 - The warmth itself is what you're after.
-- You can lie on a bed or floor, undisturbed, for a full session a few times a week.
+- You can lie on a floor or mat the manual allows, undisturbed, for a full session a few times a week.
 - Sweat, a change of clothes, and wiping the blanket down don't bother you.
 - You have closet or under-bed space but no spare wall.
 
@@ -237,7 +237,7 @@ Talk to your doctor before using a sauna blanket if any of these apply:
 - You have a fever or feel unwell.
 - You've been drinking alcohol. Wait until another day.
 
-If the user is a child or an older adult, check the manual's guidance and ask a doctor first, since heat can affect people differently with age.
+If the user is a child or an older adult, check the manual's guidance first. HigherDOSE's V3 manual, for example, says not to use the blanket with an infant or child. For older adults, ask a doctor first, since heat can affect people differently with age.
 
 ### Skip or ask a doctor first before a red light panel
 

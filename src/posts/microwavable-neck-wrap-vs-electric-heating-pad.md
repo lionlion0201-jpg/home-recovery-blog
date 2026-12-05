@@ -64,7 +64,7 @@ Comfytemp lists its wrap at 2.8 pounds and calls it weighted. The Sunbeam Neck R
 | Settings | None; you control it with heating time | Several heat settings (4 on our pick) |
 | Cord | None | Yes (9 feet on our pick) |
 | Cold use | Some can go in the fridge or freezer; check the label | No |
-| Washing | Wipe clean only (both of our wrap picks) | Some are machine washable with the controller removed |
+| Washing | Often wipe clean only (the Bed Buddy's tag says so); check the label | Some are machine washable with the controller removed |
 | Biggest safety habit | Follow the label time, check for hot spots, don't leave it heating unattended | Start low, keep sessions short, turn it off before you sleep |
 
 **Our three picks side by side**
@@ -72,7 +72,7 @@ Comfytemp lists its wrap at 2.8 pounds and calls it weighted. The Sunbeam Neck R
 | Product | Type | Heating | Heat settings | Auto-off | Fill | Cold use | Washing | Cord | Price tier | Best for | May not suit |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Sunbeam Neck Renue Heat Wrap | Electric | Outlet | 4 | 2 hours | — | No | Machine wash, controller removed | 9 ft | mid-range | Steady warmth up to the back of the head | People who want to move around without a cord |
-| Comfytemp Microwavable Neck & Shoulder Heating Pad | Microwavable | Microwave; see the label for your wattage | — | — | Flaxseed and clay beads | Fridge (per the maker) | Wipe clean only | None | budget | People who like a weighted wrap | People who want to machine-wash it |
+| Comfytemp Microwavable Neck & Shoulder Heating Pad | Microwavable | Microwave; see the label for your wattage | — | — | Flaxseed and clay beads | Not confirmed; check the label | Not confirmed; check the label | None | budget | People who like a weighted wrap | People who want a wrap they know is washable |
 | Bed Buddy Hot & Cold Wrap | Microwavable | Microwave; see the label for your wattage | — | — | Natural grains, herbs, and flowers (two-pack page; check the label) | Freezer (per the maker) | Wipe clean only | None | budget | Warm or cold use, light on the shoulders | People who want warmth that lasts a long time |
 
 Follow the heating time on the label for your microwave's wattage on the product you actually have. Price tiers are relative, not exact. Models change, so check the model number on the listing before you buy.
@@ -121,7 +121,7 @@ A microwavable wrap cools over time, but it starts hot, and Bed Buddy says not t
 |---|---|---|
 | Sunbeam Neck Renue Heat Wrap | Check the manual | 2 hours |
 | Comfytemp Microwavable Neck & Shoulder Heating Pad | Stays warm roughly 15–20 minutes | None (cools on its own) |
-| Bed Buddy Hot & Cold Wrap | We couldn't confirm | None (cools on its own) |
+| Bed Buddy Hot & Cold Wrap | Apply for 15–20 minutes at most (caution tag) | None (cools on its own) |
 
 ## The 3 Picks
 
@@ -129,9 +129,9 @@ A microwavable wrap cools over time, but it starts hot, and Bed Buddy says not t
 
 **What it's for:** steady warmth over the neck and shoulders while you stay at your desk.
 
-Sunbeam lists 4 heat settings with an LED display, a 2-hour auto-off, and a 9-foot cord. It measures 22 by 19 inches, with a tall collar that covers the back of the neck. Magnetic closures and weighted ends keep it in place. The cover is Micromink.
+Sunbeam lists 4 heat settings on a push-button controller with LED heat-setting lights, a 2-hour auto-off, and a 9-foot cord. It measures 22 by 19 inches, with a tall collar that covers the back of the neck. Magnetic closures and weighted ends keep it in place. The cover is Micromink.
 
-It's listed as machine washable: remove the controller, use cool water on a gentle cycle, no bleach or dry cleaning, and don't plug it in until completely dry.
+It's listed as machine washable: detach the controller, machine wash in cool water on a gentle cycle or hand wash, hang to dry or machine dry on a gentle, cool cycle, no bleach, dry cleaning, or wringer, and don't plug it in until completely dry.
 
 We couldn't get the manual for this model, so read the one in the box, including its warnings list. It can't be used cold.
 
@@ -155,11 +155,11 @@ Comfytemp lists a filling of flaxseed (linseed) and clay beads (some versions ad
 
 Comfytemp gives heating times by microwave wattage; follow the heating time on the label for your microwave's wattage on the wrap you receive. Comfytemp says it stays warm roughly 15 to 20 minutes.
 
-Comfytemp's FAQ for its microwavable pads says chilling one in the fridge gives a cooling feel. We found no mention of the freezer, so we wouldn't freeze it. Its care guidance for microwavable pads says to wipe the outside with a damp cloth and not to soak or machine-wash them; check the label on yours.
+We couldn't confirm on Comfytemp's site whether this wrap can be chilled or how to clean it, so follow the care label on yours. We wouldn't freeze it, soak it, or put it in the washer unless the label says you can.
 
 **Who it may not suit:**
 
-- People who want to machine-wash what they wear on their neck.
+- People who want a wrap they know they can wash. We couldn't confirm Comfytemp's care steps.
 - People who don't like weight on their shoulders.
 - People who'll heat it in a shared office microwave. You may not know the wattage, and you shouldn't walk away while it heats.
 - Anyone listed in "Who Shouldn't Use a Neck Wrap or Heating Pad" below.
@@ -175,7 +175,7 @@ Comfytemp's FAQ for its microwavable pads says chilling one in the fridge gives 
 
 Bed Buddy, made by Carex, lists a filling of natural grains, herbs, and flowers on the two-pack's product page. Fill descriptions differ between Bed Buddy listings, so check the label. We can't confirm how it smells.
 
-Bed Buddy's two-pack page gives heating times by microwave wattage; follow the heating time on the label for your microwave's wattage on the wrap you receive. For cold use, Bed Buddy says to freeze it for a few hours, and you can switch between heating and freezing.
+Bed Buddy's two-pack page gives heating times by microwave wattage; follow the heating time on the label for your microwave's wattage on the wrap you receive. For cold use, Bed Buddy's caution tag for the Hot & Cold Wrap says to put it in a sealed plastic bag in the freezer for at least 8 hours, and you can switch between heating and freezing.
 
 It can go on the neck, arms, legs, or back, per the maker. Wipe it with a damp cloth; don't wash it. We couldn't confirm its size or weight, and it may be sold singly or as a two-pack, so check the listing.
 
@@ -245,11 +245,11 @@ Some people find warmth comfortable after a desk day. It isn't a treatment; if s
 
 ### Can you use a microwavable neck wrap cold?
 
-Some can. Bed Buddy says its wrap can go in the freezer; Comfytemp mentions only the fridge. An electric pad can't be used cold.
+Some can. Bed Buddy's caution tag says its wrap can go in the freezer in a sealed plastic bag; we couldn't confirm cold use for the Comfytemp, so check its label. An electric pad can't be used cold.
 
 ### Can you wash a microwavable neck wrap?
 
-Neither of our wrap picks is; both makers say to wipe them clean. If washing matters, the Sunbeam Neck Renue is listed as machine washable with the controller removed.
+Not the Bed Buddy: its caution tag says never to submerge it and to spot clean with a damp cloth. We couldn't confirm the Comfytemp's care steps, so check its label. If washing matters, the Sunbeam Neck Renue is listed as machine washable with the controller removed.
 
 ## Microwavable Neck Wrap or Electric Heating Pad: Which Fits Your Day?
 

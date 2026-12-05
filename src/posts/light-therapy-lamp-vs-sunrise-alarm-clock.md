@@ -68,7 +68,7 @@ Philips lists the HF3520's 300 lux maximum without a distance, so the two number
 
 | Product | Type | 10,000 lux at | Brightness settings | Color temperature | Timer | Size | Price tier | Best for | May not suit |
 |---|---|---|---|---|---|---|---|---|---|
-| Carex Day-Light Classic Plus | Lamp | 12–14" | 2 (10,000 and 5,000 lux) | 4000K | Not confirmed | Large: 16" × 13" screen, height-adjustable | mid-range to premium | Light angled down over a desk | Small desks or tight spaces |
+| Carex Day-Light Classic Plus | Lamp | 12–14" | 2 (10,000 and 5,000 lux) | 4000K | None listed (the guide mentions a separate lighting timer) | Large: 16" × 13" screen, height-adjustable | mid-range to premium | Light angled down over a desk | Small desks or tight spaces |
 | Verilux HappyLight Luxe | Lamp | 6" | 4 (2,500–10,000 lux) | 3 settings (3,500K–5,000K) | Yes (1 hour, or 5-minute steps) | Slim: 11.7" × 7.5", 2 lbs | budget to mid-range | Small desks, wall mounting | People who want to sit farther back |
 | Alaska Northern Lights NorthStar 10,000 | Lamp | 24" | Not listed (adjust by distance) | 4100K | Not listed | About 2 feet wide, 10 lbs | premium | Sitting back while eating or getting ready | Small spaces; people who don't want to replace bulbs |
 | Philips SmartSleep Wake-up Light (HF3520) | Sunrise alarm | — (up to 300 lux; distance not stated) | 20 | Red to orange to yellow sunrise | Sunrise of 20–40 min | Bedside: about 7.6" tall | mid-range | Not waking to sound alone in the dark | People who want bright light after they're up |
@@ -100,14 +100,14 @@ Nearly every lamp says "10,000 lux." Before that number means anything, check:
 
 **What it's for:** bright light from above and in front while you sit at a desk or table.
 
-Carex rates the Classic Plus at 10,000 lux at 12 to 14 inches, with a second 5,000-lux setting for general task lighting. The 16" × 13" screen adjusts in height from about 22 to 31 inches and tilts so the light comes down toward you. Carex lists 4000K and says the light is UV-filtered. At 9.35 lbs, it's meant to stay on one desk.
+Carex rates the Classic Plus at 10,000 lux at 12 to 14 inches, with a second 5,000-lux setting for general task lighting. The 16" × 13" screen adjusts in height and tilts so the light comes down toward you. Carex lists 4000K and says the light is UV-filtered. At 9.35 lbs, it's meant to stay on one desk.
 
-What we couldn't confirm: a timer, and whether the light source is LED or fluorescent. We also couldn't get Carex's official manual, so read the safety section in the box before first use.
+Carex's current user guide (model CCFDL93011) lists 192 LEDs as the light source and doesn't list a built-in timer; it mentions using a separately rated lighting timer if you want the lamp to come on as you wake. Its safety notes say to ask a doctor or eye doctor first if you have eye problems or have had eye surgery, not to use it if you have macular degeneration, not to leave it on for more than 60 minutes in therapy mode, and that the bright light may contribute to migraines in some people.
 
 **Who it may not suit:**
 
 - People with a small desk or who want to move the lamp around.
-- People who want an auto-off timer (we couldn't confirm one; check the listing).
+- People who want a built-in auto-off timer. Carex's guide doesn't list one.
 - Anyone listed in "Who Shouldn't Buy a Light Therapy Lamp" below.
 
 <div class="cta-box">
@@ -193,7 +193,7 @@ If you share a bedroom, the alarm's light can reach your partner too; our compar
 
 ## Who Shouldn't Buy a Light Therapy Lamp (or Should Ask a Doctor First)
 
-- **You've had low mood for a while, or think you might have SAD.** See a doctor first; a lamp isn't a diagnosis or treatment plan. NIMH encourages talking with a provider about the benefits and risks of treatment options, and health sources such as Mayo Clinic suggest using a light box with a provider's guidance.
+- **You've had low mood for a while, or think you might have SAD.** See a doctor first; a lamp isn't a diagnosis or treatment plan. NIMH encourages talking with a provider about the benefits and risks of treatment options, and Mayo Clinic suggests using a light box under a provider's guidance.
 - **You have an eye condition or are at risk of one** (such as glaucoma, cataracts, eye damage from diabetes, or macular degeneration). Ask an eye doctor or provider first. NIMH, Mayo Clinic, the Verilux manual, and the NorthStar guide all raise this.
 - **You take medication that increases light sensitivity.** Check with your doctor or pharmacist first (NIMH, Verilux manual, NorthStar guide).
 - **You have bipolar disorder.** Talk with your provider about whether and when to use a lamp. Mayo Clinic advises caution, and the Verilux manual mentions possible hypomania.
@@ -222,7 +222,7 @@ NIMH and Mayo Clinic describe it as a morning routine. The NorthStar guide notes
 
 ### Do light therapy lamps need a prescription?
 
-The lamps in this guide are sold directly to consumers. Health sources such as Mayo Clinic still suggest using one with a provider's guidance.
+The lamps in this guide are sold directly to consumers. Mayo Clinic notes you can buy one without a prescription but suggests using it under a provider's guidance.
 
 ## Lamp, Sunrise Alarm, or Both?
 

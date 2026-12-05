@@ -71,11 +71,11 @@ Two machines aren't automatically better. Running two at once adds up to more to
 
 ### Volume: Start Low
 
-Loud sound over many hours can be hard on your hearing, and a machine that's too loud may disturb your sleep instead of helping it. Start at the lowest setting that takes the edge off the snoring, not the setting that makes it disappear. You may not be able to cover it completely, and that's fine if it lets you fall asleep. Make sure you can still hear a smoke alarm. Follow your machine's manual, and if you notice ringing in your ears or changes in your hearing, talk to a doctor.
+Loud sound over many hours can be hard on your hearing, and a machine that's too loud may disturb your sleep instead of helping it. Start at the lowest setting that takes the edge off the snoring, not the setting that makes it disappear. You may not be able to cover it completely, and that's fine if it lets you fall asleep. Make sure you can still hear a smoke alarm. Follow your machine's manual (Dreamegg's safety information for the Classic D1, for example, says to limit noise exposure to protect hearing), and if you notice ringing in your ears or changes in your hearing, talk to a doctor.
 
 ### Keep the Cords and Small Parts Out of Reach of Kids and Pets
 
-Route power and charging cables where they won't be pulled or chewed, and keep small machines off the edge of a nightstand where a pet could knock them down. If young children share the room or come into your bed, follow the manufacturer's placement and volume guidance.
+Route power and charging cables where they won't be pulled or chewed, and keep small machines off the edge of a nightstand where a pet could knock them down. Don't use a machine whose power cord is damaged, as Dreamegg's safety information for the Classic D1 also notes. If young children share the room or come into your bed, follow the manufacturer's placement and volume guidance.
 
 ## White Noise Machines for a Snoring Partner, Compared
 
@@ -84,10 +84,10 @@ We narrowed this down to two bedside machines that take different approaches: a 
 | | LectroFan Micro2 (compact model) | Dreamegg Classic D1 |
 |---|---|---|
 | Size and placement | Small and easy to reposition on a nightstand or shelf | Tabletop unit that mostly stays in one spot |
-| Low-sound options | Fan sounds plus white, pink, and brown noise options, per the maker | White noise, fan, and nature sounds, per the maker; check the listing for brown noise |
-| Power | Rechargeable battery, per the maker | Plugs in; check the listing for the cable and adapter |
+| Low-sound options | Fan sounds plus white, pink, and brown noise options, per the maker | 24 white noise, fan, and nature sounds, per the maker; check the listing for brown noise |
+| Power | Rechargeable battery, per the maker | Plugs in; no rechargeable battery, per Dreamegg's Amazon listing |
 | Using two at once | Small enough to run one per side; the maker says two Micro2+ units (the newer version) can be paired for stereo | Possible, but larger to set up on both sides |
-| Light | Small status lights, per the maker; check the listing for details | Built-in night light, per the maker; check whether it can be turned off |
+| Light | Small status lights, per the maker; check the listing for details | Built-in night light, per the maker and Dreamegg's Amazon listing; check whether it can be turned off |
 | Price tier | budget to mid-range | budget |
 | Best for | Couples who want to experiment with placement, or one machine per side | People who want to try many sounds before settling on one |
 | May not suit | People who want a machine that's always plugged in and never needs charging | People who want a fully dark room or a very small footprint |
@@ -123,7 +123,7 @@ Being battery-powered, it can also go in a travel bag. For trips specifically, s
 
 **What it's for:** trying a wide range of sounds to find the one that covers your partner's snoring best.
 
-The Dreamegg Classic D1 is a plug-in tabletop unit, and Dreamegg also sells related versions (such as the Classic D1+ and D1 Nova) that differ in how many sounds they include, so the listing matters here more than usual. If brown noise or a fan sound is what you want to try, confirm it's included in the exact version you're looking at.
+The Dreamegg Classic D1 is a plug-in tabletop unit with 24 sounds. Dreamegg's Amazon listing shows no rechargeable battery and a timer you can set to 30, 60, or 90 minutes or leave always on. Dreamegg also sells related versions (such as the Classic D1+ and D1 Nova) that differ in how many sounds they include, so the listing matters here more than usual. If brown noise or a fan sound is what you want to try, confirm it's included in the exact version you're looking at.
 
 The case for this machine is choice. If you aren't sure whether white, pink, brown, or fan sounds will suit you, a machine with many options lets you experiment without buying a second one. The maker lists a built-in night light. If you want the room fully dark, check whether the light can be switched off; our guide to [white noise machines without light]({{ '/posts/white-noise-machine-without-light/' | url }}) covers that question in detail.
 
