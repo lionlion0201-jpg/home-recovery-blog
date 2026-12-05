@@ -47,5 +47,28 @@
         "new": "**Are compression boots worth it for nurses?**\nIt depends on where your legs feel heavy and how much routine you'll keep up. These are home air massagers, and the manuals we read describe temporary relief of minor muscle aches and pains, not treatment of swelling or any condition. They make the most sense if your legs feel heavy after a shift and you can set aside at least 15 minutes with your legs stretched out. Check \"Who Should Skip Compression Boots or Ask a Doctor First\" before buying, and if one leg is swollen or painful, see a doctor instead.\n\n**Are compression boots the same as compression socks?**"
       }
     ]
+  },
+  {
+    "id": "2026-12-05-4",
+    "slug": "red-light-therapy-vs-massage-gun",
+    "query": "(商品名の訂正。検索語の改善ではない)",
+    "reason": "記事中の商品名「Mito RED MitoPRO 2.0」は、メーカー公式(mitoredlight.com)の現行の名前で確認できなかった。公式のパネルは MitoPRO series(MitoPRO+ / MitoPRO X)、MitoADAPT など。「2.0」は MitoMIN・MitoMID など小型機の名前に付いている。存在しない型番のままだと読者が Amazon で別物を選ぶおそれがあるため、シリーズ名にそろえ、Amazon の検索語も合わせる。説明文(赤色光+近赤外線の中型パネル)は公式の MitoPRO の仕様と矛盾しないので変えない",
+    "changes": [
+      {
+        "file": "src/posts/red-light-therapy-vs-massage-gun.md",
+        "old": "<p><strong>Mito RED MitoPRO 2.0</strong> — A mid-size panel with both red and near-infrared wavelengths, designed for people who want a dedicated at-home recovery routine rather than a one-time treatment.</p>\n<a href=\"https://www.amazon.com/s?k=Mito+RED+MitoPRO+2.0&tag=quietrecover-20\" rel=\"nofollow sponsored\" target=\"_blank\">Check Price on Amazon</a>",
+        "new": "<p><strong>Mito Red Light MitoPRO series</strong> — A mid-size panel with both red and near-infrared wavelengths, designed for people who want a dedicated at-home recovery routine rather than a one-time treatment.</p>\n<a href=\"https://www.amazon.com/s?k=Mito+Red+Light+MitoPRO&tag=quietrecover-20\" rel=\"nofollow sponsored\" target=\"_blank\">Check Price on Amazon</a>"
+      },
+      {
+        "file": "src/posts/red-light-therapy-vs-massage-gun.md",
+        "old": "- **Mito RED MitoPRO 2.0** — best for people committing to an ongoing red light routine rather than occasional use, particularly if general stiffness (rather than acute soreness) is the main complaint.",
+        "new": "- **Mito Red Light MitoPRO series** — best for people committing to an ongoing red light routine rather than occasional use, particularly if general stiffness (rather than acute soreness) is the main complaint."
+      },
+      {
+        "file": "src/posts/red-light-therapy-vs-massage-gun.md",
+        "old": "<p><strong>Mito RED MitoPRO 2.0</strong> — passive, routine-based red light recovery.<br>\n<a href=\"https://www.amazon.com/s?k=Mito+RED+MitoPRO+2.0&tag=quietrecover-20\" rel=\"nofollow sponsored\" target=\"_blank\">Check Price on Amazon</a></p>",
+        "new": "<p><strong>Mito Red Light MitoPRO series</strong> — passive, routine-based red light recovery.<br>\n<a href=\"https://www.amazon.com/s?k=Mito+Red+Light+MitoPRO&tag=quietrecover-20\" rel=\"nofollow sponsored\" target=\"_blank\">Check Price on Amazon</a></p>"
+      }
+    ]
   }
 ]
