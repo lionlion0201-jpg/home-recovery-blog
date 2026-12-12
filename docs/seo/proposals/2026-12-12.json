@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2026-12-12-1",
+    "slug": "apple-watch-vs-oura-ring-sleep-tracking",
+    "query": "why choose an apple watch over oura ring",
+    "reason": "検索語 'why choose an apple watch over oura ring' が平均10.0位・表示2(11/10〜12/08)。表示が2回と少なく、効果は断定できない。ページ全体は47.8位・表示44で、他に4〜20位の語は無い(11/01の改善から28日以上経過)。買う前の『なぜ Apple Watch を選ぶのか』に答える節が記事に無いため、説明文にその言い回しを入れ、記事内の表(購読不要・画面あり・夜の充電)だけを根拠にした短い節を足す。既に公開済みの smart-ring-no-subscription-oura-alternative へのリンクを1つ足す。新しい仕様・数値・体験談は足さない",
+    "changes": [
+      {
+        "file": "src/posts/apple-watch-vs-oura-ring-sleep-tracking.md",
+        "old": "description: \"Oura Ring vs Apple Watch for sleep tracking: how they differ on deep sleep, comfort, and price, and whether owning both is worth it.\"",
+        "new": "description: \"Why choose an Apple Watch over an Oura Ring for sleep? Compare deep sleep tracking, comfort, battery, and membership cost, and whether owning both is worth it.\""
+      },
+      {
+        "file": "src/posts/apple-watch-vs-oura-ring-sleep-tracking.md",
+        "old": "## Quick Reference: Which Setup Fits You?",
+        "new": "### Why Choose an Apple Watch Over an Oura Ring?\n\nThe Apple Watch makes sense if you want one device for everything: a full screen, notifications, and fitness features, with sleep tracking as one feature among many. Per the comparison table above, it doesn't require a subscription, while the Oura Ring needs a membership for its full app features. The trade-offs are the ones covered earlier: a watch typically needs a regular charge, and some side sleepers find it less comfortable overnight. If the membership is your sticking point and you only want sleep data, [our comparison of smart rings with no subscription]({{ '/posts/smart-ring-no-subscription-oura-alternative/' | url }}) shows the alternatives.\n\n## Quick Reference: Which Setup Fits You?"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-12-2",
+    "slug": "no-drill-blackout-for-renters",
+    "query": "blackout curtains for bedroom no drilling",
+    "reason": "検索語 'blackout curtains for bedroom no drilling' が平均17.0位・表示2(11/10〜12/08)。ページ全体は48.8位・表示38で、他に4〜20位の語は無い(10/25の改善から28日以上経過)。表示が少なく効果は断定できない。タイトルは既に 'Blackout Curtains for Renters, No Drill' なので変えず、説明文に 'bedroom' と 'no drilling' を入れる。本文には記事内の既存記述(つっぱり棒・枠内取り付けの隙間・賃貸契約の確認)だけで答える FAQ を足し、公開済みの blackout-curtains-sleep-masks-for-day-sleepers へのリンクを1つ足す",
+    "changes": [
+      {
+        "file": "src/posts/no-drill-blackout-for-renters.md",
+        "old": "description: \"Need blackout curtains for renters with no drill? We compare a stick-on paper shade, a hook-and-loop window cover, and a tension-mount shade for a renter friendly blackout window.\"",
+        "new": "description: \"Blackout curtains for a bedroom with no drilling? We compare a stick-on paper shade, a hook-and-loop window cover, and a tension-mount shade for renters.\""
+      },
+      {
+        "file": "src/posts/no-drill-blackout-for-renters.md",
+        "old": "**Are there blackout curtains for renters with no drill?**",
+        "new": "**Can I hang blackout curtains in a bedroom without drilling?**\n\nYes. If you already own blackout curtains, a tension rod inside the window frame holds them without screws. The catch is that the rod sits inside the frame, so the curtain can't extend past the window and light tends to come in around the edges. A tension-mount shade or a frame-sealing cover leaves fewer gaps. Check your lease before attaching anything, and if edge light is the main problem, our [blackout curtains vs. sleep masks comparison]({{ '/posts/blackout-curtains-sleep-masks-for-day-sleepers/' | url }}) covers how to handle it.\n\n**Are there blackout curtains for renters with no drill?**"
+      }
+    ]
+  }
+]
