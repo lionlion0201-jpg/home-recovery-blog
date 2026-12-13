@@ -59,9 +59,9 @@ Because Whoop is built around this one loop of sleep, recovery, and strain, it t
 Specs, models, and membership options change often for both brands, so confirm current details and pricing on the product page before you buy.
 
 <div class="cta-box">
-<p><strong>Compare current listings:</strong> Check the latest models and availability for both devices.</p>
+<p><strong>Compare current listings:</strong> Check the latest Apple Watch models and availability.</p>
 <p><a href="https://www.amazon.com/s?k=Apple+Watch&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">See Apple Watch listings on Amazon</a></p>
-<p><a href="https://www.amazon.com/s?k=whoop+5.0&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">See Whoop 5.0 listings on Amazon</a></p>
+<p>Whoop is sold with a membership. Plans and availability change, so check <a href="https://www.whoop.com/" target="_blank">Whoop's official site</a> for current options.</p>
 </div>
 
 ## Wearing Them at Night: Comfort, Charging, and Side Sleeping
@@ -141,10 +141,7 @@ Neither the Apple Watch nor Whoop is designed to diagnose sleep disorders. Even 
 
 If you want the Apple Watch's features but charging is the deal-breaker, the Ultra line is designed for longer battery life than the standard models. It's bigger and heavier on the wrist, which some side sleepers may notice, and it sits at the premium end. But for people who want a full smartwatch and fewer charging interruptions, it's worth a look. If you simply want a lower-cost entry point into Apple Watch sleep tracking, the budget-tier Apple Watch SE is also an option, with fewer features than the flagship models.
 
-<div class="cta-box">
-<p><strong>Leaning toward Whoop?</strong> Check current Whoop listings and availability.</p>
-<p><a href="https://www.amazon.com/s?k=whoop+band&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">See Whoop band listings on Amazon</a></p>
-</div>
+*Leaning toward Whoop? Membership plans and availability change, so check [Whoop's official site](https://www.whoop.com/) for current options.*
 
 ## Who Should Skip Both
 
@@ -195,9 +192,9 @@ Sleep scores and stages from consumer wearables are estimates, not medical measu
 Whoop vs. Apple Watch for sleep comes down to what you want on your wrist at night and how you want to pay for it. If you want a do-everything smartwatch, no membership, and you can build a daily charging habit, an Apple Watch is likely the better fit. If you want a quiet, screenless tracker focused on sleep and recovery, and you're fine with an ongoing membership, Whoop is likely the better fit.
 
 <div class="cta-box">
-<p><strong>Ready to choose?</strong> Compare current listings for both.</p>
+<p><strong>Ready to choose?</strong> Compare current Apple Watch listings, or check Whoop's plans.</p>
 <p><a href="https://www.amazon.com/s?k=Apple+Watch&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">See Apple Watch listings on Amazon</a></p>
-<p><a href="https://www.amazon.com/s?k=whoop+5.0&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">See Whoop 5.0 listings on Amazon</a></p>
+<p>Whoop is sold with a membership. Plans and availability change, so check <a href="https://www.whoop.com/" target="_blank">Whoop's official site</a> for current options.</p>
 </div>
 
 If neither feels right, that's useful to know too. {% whenPublished "oura-ring-vs-whoop-sleep-tracking" %}You can compare a ring-style tracker in [our Whoop vs. Oura Ring guide]({{ '/posts/oura-ring-vs-whoop-sleep-tracking/' | url }}).{% endwhenPublished %}

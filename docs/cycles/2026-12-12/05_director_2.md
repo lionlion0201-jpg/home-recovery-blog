@@ -61,3 +61,33 @@
 
 ## 承認の場合
 - プロモーターへ引き渡し可能(公開の最終承認と Amazon 確認は人間)
+
+## 再判定(2026-12-13、Amazon 確認の反映後)
+
+対象の修正: 進行役による Soundcore Sleep A30 の Amazon リンク2か所の削除と、公開済み記事 sleep-earbuds-vs-earplugs-snoring-partner への内部リンクへの置き換え(`git diff` で確認)。共通ルール `rule of foreign affiliate.md` と `docs/agents/director.md` のチェックリストを再度読んで照合した。
+
+### 判定: 承認
+
+- プロモーターへ引き渡し可能。最終的な公開承認は人間が行う
+
+### チェック結果
+
+| 項目 | 結果 | 根拠 |
+|---|---|---|
+| `build_review.py` | error 0件 / warn 0件 | 2026-12-13 実行(対象11本) |
+| Amazon リンク | 3件すべて適合 | MUSICOZY(L111)、CozyPhones(L135)、ヘッドバンドの一般検索(L262)。いずれも `tag=quietrecover-20` と `rel="nofollow sponsored"`。Sleep A30 の Amazon リンクは0件 |
+| 内部リンク | 適合 | L157(Markdown)と L263(HTML の a タグ)とも `{{ '/posts/sleep-earbuds-vs-earplugs-snoring-partner/' \| url }}` 形式。リンク先は公開済み(date 2026-10-15、下書きの印なし)。内部リンクなので `rel="nofollow sponsored"` は不要 |
+| リンク先の内容との一致 | 適合 | L157 は「Ozlo Sleepbuds と Soundcore Sleep A20 を詳しく比較」と案内しており、リンク先は実際にこの2つを H3 で扱っている(A30 は扱っていないが、そうとは書いていない) |
+| FTC 開示 | 実態に合う | 冒頭の開示文は "contains affiliate links"。Amazon リンクは3件残っているため正しい |
+| CTA ボックス形式 | 適合 | A30 の節のボックスは削除され、他の2商品のボックスと冒頭・まとめのボックスは形式を維持。まとめボックス(L260-264)は「ヘッドバンドは Amazon、イヤホンは比較記事へ」で、見出し文 "Start with a soft headband … or go to sleep earbuds …" と中身が合っている |
+| 価格・値引き・セール名 | なし | 追加文に金額の記載なし |
+| 断定 | なし | 追加文は "If the Sleep A30 isn't easy to find where you shop" の条件つきで、「Amazon で売っていない」とは断定していない |
+| 新しい事実の主張 | なし | L144 の "listing" → "product details" は言い換えのみ。L157 とまとめの追加文は案内文で、新しい製品情報を足していない |
+| 文章のつながり | 問題なし | A30 の節は「Who it isn't right for」→ 比較記事への案内 → H2「Headband or Earbuds?」と自然につながる |
+
+### 軽微な気づき(差し戻し理由ではない)
+- 比較表(L82)の A30 の列と L86 には "check the listing" が残る。A30 への購入リンクがなくなったため、読者がどの "listing" を見ればよいか少し分かりにくい。直すなら A30 の列だけ "check the product details" に揃える程度。
+- A30 は記事の3つの候補の1つとして残るが、この記事からは買う先へ案内していない。規約上の問題はない。収益と読者の使いやすさの面で、A30 の節を A20 / Ozlo への案内に寄せるかどうかは、次回の改善案で人間が判断すればよい。
+
+### 要対応
+なし

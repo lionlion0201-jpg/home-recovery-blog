@@ -141,7 +141,7 @@ If you've tried a headband and found it too warm, too bulky, or too prone to sli
 
 **What it's for:** side sleepers who want something smaller than a headband, and who'd also like help with outside noise, not just sound to listen to.
 
-The Soundcore Sleep A30 is a pair of sleep earbuds from Anker's Soundcore brand. The manufacturer describes it as designed for sleep, with a small earbud shape meant to sit inside the ear rather than sticking out, and with noise reduction intended for nighttime use. Like many sleep earbuds, it works with a companion app where you can choose sounds and adjust settings. Soundcore also sells a "Sleep A30 Special" version, and details can differ between versions, so check the listing for the exact one.
+The Soundcore Sleep A30 is a pair of sleep earbuds from Anker's Soundcore brand. The manufacturer describes it as designed for sleep, with a small earbud shape meant to sit inside the ear rather than sticking out, and with noise reduction intended for nighttime use. Like many sleep earbuds, it works with a companion app where you can choose sounds and adjust settings. Soundcore also sells a "Sleep A30 Special" version, and details can differ between versions, so check the product details for the exact one.
 
 The main reason a side sleeper might choose earbuds over a headband is that there's no fabric band around your head. That can matter for hot sleepers and for people who dislike the feeling of something wrapped around their head. The earbuds also block some outside sound physically, which a headband doesn't do.
 
@@ -154,12 +154,7 @@ The main reason a side sleeper might choose earbuds over a headband is that ther
 
 **Who it isn't right for:** people who don't like anything in their ears, people who need to hear their surroundings clearly at night, and anyone who'd rather not charge a device every day.
 
-<div class="cta-box">
-<p><strong>Soundcore Sleep A30</strong> — sleep earbuds with a small, low-profile design and noise reduction described by the maker.</p>
-<a href="https://www.amazon.com/s?k=Soundcore+Sleep+A30&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">Check Price on Amazon</a>
-</div>
-
-If you're curious about other sleep earbuds, including the Ozlo Sleepbuds and the Soundcore Sleep A20, our [sleep earbuds vs. earplugs guide]({{ '/posts/sleep-earbuds-vs-earplugs-snoring-partner/' | url }}) covers them in more detail.
+If the Sleep A30 isn't easy to find where you shop, or you want to compare other sleep earbuds, including the Ozlo Sleepbuds and the Soundcore Sleep A20, our [sleep earbuds vs. earplugs guide]({{ '/posts/sleep-earbuds-vs-earplugs-snoring-partner/' | url }}) covers them in more detail.
 
 ## Headband or Earbuds? Which Fits Your Situation
 
@@ -264,5 +259,6 @@ Whichever you choose, check the return policy before you buy, keep the volume lo
 
 <div class="cta-box">
 <p><strong>Ready to compare?</strong> Start with a soft headband if earbuds have hurt on your side, or go to sleep earbuds if a headband feels too warm.</p>
-<p><a href="https://www.amazon.com/s?k=sleep+headphones+bluetooth+headband&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">See sleep headband headphones on Amazon</a> · <a href="https://www.amazon.com/s?k=Soundcore+Sleep+A30&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">See Soundcore Sleep A30 on Amazon</a></p>
+<p><a href="https://www.amazon.com/s?k=sleep+headphones+bluetooth+headband&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">See sleep headband headphones on Amazon</a></p>
+<p>Prefer earbuds? Our <a href="{{ '/posts/sleep-earbuds-vs-earplugs-snoring-partner/' | url }}">sleep earbuds vs. earplugs guide</a> compares sleep earbud options in more detail.</p>
 </div>

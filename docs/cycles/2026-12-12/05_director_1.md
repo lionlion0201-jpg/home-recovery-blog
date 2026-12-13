@@ -53,3 +53,33 @@
 1. Amazon 確認: 検索結果の先頭に現行の Apple Watch(Series 12 / Ultra 4)が出るか。Whoop が公式・正規の出品で買えるか(無い場合の対応は 04_factcheck_1.md の Amazon 確認リストのとおり)
 2. Whoop の紹介プログラムの有無と規約
 3. 公開後、既存2記事から本記事への逆方向リンクの追加(設計図の提案)
+
+## 再判定(2026-12-13、Amazon 確認の反映後)
+
+対象の修正: 進行役による Whoop の Amazon リンク3か所の削除と Whoop 公式サイトへの案内への置き換え、CTA 見出し文の調整(`git diff` で確認)。共通ルール `rule of foreign affiliate.md` と `docs/agents/director.md` のチェックリストを再度読んで照合した。
+
+### 判定: 承認
+
+- プロモーターへ引き渡し可能。最終的な公開承認は人間が行う
+
+### チェック結果
+
+| 項目 | 結果 | 根拠 |
+|---|---|---|
+| `build_review.py` | error 0件 / warn 0件 | 2026-12-13 実行(対象11本) |
+| Amazon リンク | 3件すべて適合 | 残りは Apple Watch ×2(L63, L196)と Apple Watch Ultra ×1(L95)。いずれも `tag=quietrecover-20` と `rel="nofollow sponsored"`。Whoop の Amazon リンクは0件 |
+| Whoop 公式サイトへのリンク | 適合 | `https://www.whoop.com/` の通常リンク(L64, L144, L197)。アフィリエイトではないため `rel="nofollow sponsored"` 不要。紹介プログラム等のタグも付いていない |
+| FTC 開示 | 実態に合う | 冒頭の開示文は "contains affiliate links" で、Amazon のアフィリエイトリンクは残っているため正しい。Whoop リンクを報酬つきと読める記述はない |
+| CTA ボックス形式 | 適合 | `<div class="cta-box">` の形は維持。L62 と L195 の見出し文は Apple Watch 側+Whoop は公式で確認、の中身と一致。旧「Leaning toward Whoop?」ボックスは斜体の1文(L144)に変わったが、ボックス内に売り込みリンクがないので形式上の問題はない |
+| 価格・値引き・セール名 | なし | 追加文に金額・プラン名・料金の記載なし |
+| 断定 | なし | 追加文は "Plans and availability change, so check …" の案内のみ |
+| 新しい事実の主張 | 実質なし | 追加した事実は「Whoop は会員制で販売」だけで、本文(比較表・会員費の節)ですでに述べている内容。Amazon で買えない等の新しい主張は書いていない |
+| Ultra リンクを残す判断 | 妥当 | 本文の Ultra の記述は L85・L142・L180 の3か所で、すべて "Ultra line" の総称(電池が長い・大きい・premium tier)。Ultra 4 や世代固有の仕様・数値は書かれていない。検索で Ultra 2・3 が出ても記述と食い違わない |
+| 文章のつながり | 問題なし | L59 "confirm current details and pricing on the product page" → L61 のボックス、L142 の Ultra の段落 → L144 の Whoop 案内 → H2「Who Should Skip Both」と自然につながる。まとめ L192 の結論も両方の選択肢を残したまま CTA と合っている |
+
+### 軽微な気づき(差し戻し理由ではない)
+- L64 と L197 に同じ文("Whoop is sold with a membership. Plans and availability change, …")が2回ある。L144 も近い文。読者には少しくどいが、規約上の問題はない。直すなら L197 を "check Whoop's plans on its official site" 程度に短くする。
+- 前回の判定の「人間の確認 1」(Series 12 / Ultra 4 が先頭に出るか)は、Ultra 4 が出ない結果だったが、本文が世代名を書いていないため対応不要。
+
+### 要対応
+なし
