@@ -2,12 +2,10 @@
 layout: post.njk
 title: "Heated Seat Massager for Back: Sofa, Chair, or Car Seat?"
 description: "Choosing a heated seat massager for back use at home or in the car? We compare vibration and shiatsu cushions by where you'll sit, power, and heat timers."
-date: 2026-11-14
+date: 2026-12-16
 tags: post
+publishAt: "2026-12-16T09:00:00+09:00"
 category: Recovery
-published: false
-permalink: false
-eleventyExcludeFromCollections: true
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. Not medical advice: this article is for general informational purposes only and is not a substitute for advice from a doctor. Our picks are based on manufacturer websites, manuals, and published product information. We have not used these products ourselves. Your device's manual and safety warnings take priority over anything in this article.*

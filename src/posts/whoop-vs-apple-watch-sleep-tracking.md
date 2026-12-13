@@ -2,12 +2,10 @@
 layout: post.njk
 title: "Whoop vs. Apple Watch for Sleep: Which One Fits Your Nights?"
 description: "Whoop vs Apple Watch for sleep tracking: how each handles overnight comfort, charging, membership fees and morning insights, and who each one doesn't suit."
-date: 2026-12-12
+date: 2027-01-03
 tags: post
+publishAt: "2027-01-03T09:00:00+09:00"
 category: Wearables
-published: false
-permalink: false
-eleventyExcludeFromCollections: true
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. Not medical advice: this article is for general informational purposes only and is not a substitute for advice from a doctor. This comparison is based on manufacturer websites and published product information. We have not used these products ourselves.*

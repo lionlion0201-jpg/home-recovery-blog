@@ -2,12 +2,10 @@
 layout: post.njk
 title: "Non-Wearable Sleep Tracker: Under-Mattress Pad or Bedside Sensor?"
 description: "Want sleep data without a ring or watch? We compare non-wearable sleep trackers, an under-mattress pad and bedside sensors, by bed fit, phone, power, and subscription."
-date: 2026-11-21
+date: 2026-12-22
 tags: post
+publishAt: "2026-12-22T09:00:00+09:00"
 category: Sleep
-published: false
-permalink: false
-eleventyExcludeFromCollections: true
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. Not medical advice: this article is for general informational purposes only and is not a substitute for advice from a doctor. Our picks are based on manufacturer specifications, official support pages and published product information. We have not used these products ourselves.*

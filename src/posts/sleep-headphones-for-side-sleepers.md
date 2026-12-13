@@ -2,12 +2,10 @@
 layout: post.njk
 title: "Best Sleep Headphones for Side Sleepers: Headband vs. Earbuds"
 description: "Side sleeping makes ears ache, and earbuds slip out? Compare sleep headband headphones and sleep earbuds on fit, comfort and upkeep for side sleepers."
-date: 2026-12-12
+date: 2026-12-30
 tags: post
+publishAt: "2026-12-30T09:00:00+09:00"
 category: Sleep
-published: false
-permalink: false
-eleventyExcludeFromCollections: true
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. Not medical advice: this article is for general informational purposes only and is not a substitute for advice from a doctor. Our picks are based on manufacturer descriptions, published product information, and patterns that come up often in customer reviews. We have not used these products ourselves.*

@@ -2,12 +2,10 @@
 layout: post.njk
 title: "Red Light Therapy vs. Sauna Blanket: Which Should You Buy First for Home Recovery?"
 description: "Red light therapy vs. sauna blanket: compare setup time, space, safety, and who each is not for, so you can pick your first home recovery buy."
-date: 2026-12-05
+date: 2026-12-28
 tags: post
+publishAt: "2026-12-28T09:00:00+09:00"
 category: Recovery
-published: false
-permalink: false
-eleventyExcludeFromCollections: true
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. Not medical advice: this article is for general informational purposes only and is not a substitute for advice from a doctor. Our picks are based on manufacturer websites, manuals, and published product information. We have not used these products ourselves. Your device's manual and safety warnings take priority over anything in this article.*

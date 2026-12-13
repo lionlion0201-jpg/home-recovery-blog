@@ -2,12 +2,10 @@
 layout: post.njk
 title: "Microwavable Neck Wrap vs. Electric Heating Pad at Your Desk"
 description: "Microwavable neck wrap vs. electric heating pad after a desk day: we compare heating, timers, washing, and what the manuals say about safe use."
-date: 2026-11-28
+date: 2026-12-20
 tags: post
+publishAt: "2026-12-20T09:00:00+09:00"
 category: Recovery
-published: false
-permalink: false
-eleventyExcludeFromCollections: true
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. Not medical advice: this article is for general informational purposes only and is not a substitute for advice from a doctor. Our picks are based on manufacturer websites, manuals, and published product information. We have not used these products ourselves. Your product's manual and safety warnings take priority over anything in this article.*

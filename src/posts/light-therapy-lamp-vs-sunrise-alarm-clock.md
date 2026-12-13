@@ -2,12 +2,10 @@
 layout: post.njk
 title: "Light Therapy Lamp vs. Sunrise Alarm Clock for Dark Mornings"
 description: "Light therapy lamp vs. sunrise alarm clock for dark winter mornings: brightness, the distance behind 10,000 lux, timers, and who should ask a doctor first."
-date: 2026-11-28
+date: 2026-12-18
 tags: post
+publishAt: "2026-12-18T09:00:00+09:00"
 category: Sleep
-published: false
-permalink: false
-eleventyExcludeFromCollections: true
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. Not medical advice: this article is for general informational purposes only and is not a substitute for advice from a doctor. Light therapy lamps and sunrise alarm clocks aren't a substitute for medical care. Our picks are based on manufacturer websites, manuals, and published product information. We have not used these products ourselves.*

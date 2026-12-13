@@ -2,12 +2,10 @@
 layout: post.njk
 title: "Best White Noise Machine for a Snoring Partner: Bedside Picks and Where to Put Them"
 description: "Partner's snoring keeping you up? We compare bedside white noise machines for snoring by sound type, placement, and upkeep, and explain when to see a doctor."
-date: 2026-12-05
+date: 2027-01-01
 tags: post
+publishAt: "2027-01-01T09:00:00+09:00"
 category: Sleep
-published: false
-permalink: false
-eleventyExcludeFromCollections: true
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. Not medical advice: this article is for general informational purposes only and is not a substitute for advice from a doctor. Our picks are based on manufacturer websites and published product information. We have not used these products ourselves.*

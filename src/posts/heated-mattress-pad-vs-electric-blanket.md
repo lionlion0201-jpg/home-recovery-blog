@@ -2,12 +2,10 @@
 layout: post.njk
 title: "Heated Mattress Pad vs. Electric Blanket: Which to Choose?"
 description: "Heated mattress pad vs. electric blanket for one sleeper: we compare where the heat comes from, timers, washing, and what the manuals say about using them overnight."
-date: 2026-11-28
+date: 2026-12-14
 tags: post
+publishAt: "2026-12-14T09:00:00+09:00"
 category: Sleep
-published: false
-permalink: false
-eleventyExcludeFromCollections: true
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. Not medical advice: this article is for general informational purposes only and is not a substitute for advice from a doctor. Our picks are based on manufacturer websites, manuals, and published product information. We have not used these products ourselves. Your heated bedding's manual and safety warnings take priority over anything in this article.*
