@@ -1,8 +1,17 @@
 {
-  "decided_at": "2026-11-15T12:49:17.649Z",
-  "file": "レビュー決定/US/decisions_US_261115.json",
+  "decided_at": "2026-12-13T01:18:17.294Z",
+  "file": "レビュー決定/US/decisions_US_261213.json",
   "approved": [
-    "sleep-mask-for-side-sleepers",
-    "white-noise-machine-for-day-sleepers"
+    "heated-mattress-pad-vs-electric-blanket",
+    "heated-seat-massager-for-back",
+    "light-therapy-lamp-vs-sunrise-alarm-clock",
+    "microwavable-neck-wrap-vs-electric-heating-pad",
+    "non-wearable-sleep-tracker",
+    "quiet-air-purifier-for-bedroom",
+    "quiet-massage-gun-for-apartments",
+    "red-light-therapy-vs-sauna-blanket",
+    "sleep-headphones-for-side-sleepers",
+    "white-noise-machine-for-snoring-partner",
+    "whoop-vs-apple-watch-sleep-tracking"
   ]
 }
