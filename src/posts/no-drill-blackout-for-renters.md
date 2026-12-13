@@ -1,11 +1,12 @@
 ---
 layout: post.njk
 title: "Blackout Curtains for Renters, No Drill: 3 Shades That Stick, Clip, or Tension-Mount"
-description: "Need blackout curtains for renters with no drill? We compare a stick-on paper shade, a hook-and-loop window cover, and a tension-mount shade for a renter friendly blackout window."
+description: "Blackout curtains for a bedroom with no drilling? We compare a stick-on paper shade, a hook-and-loop window cover, and a tension-mount shade for renters."
 date: 2026-10-28
 tags: post
 publishAt: "2026-10-28T09:00:00+09:00"
 category: Sleep
+updated: 2026-12-13
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -174,6 +175,10 @@ We looked at dark static cling film, such as Gila Privacy Control Black, and did
 - **Anyone with sleep trouble that goes on for weeks.** A darker room is one variable. If you keep having trouble sleeping, talk to a doctor.
 
 ## FAQ
+
+**Can I hang blackout curtains in a bedroom without drilling?**
+
+Yes. If you already own blackout curtains, a tension rod inside the window frame holds them without screws. The catch is that the rod sits inside the frame, so the curtain can't extend past the window and light tends to come in around the edges. A tension-mount shade or a frame-sealing cover leaves fewer gaps. Check your lease before attaching anything, and if edge light is the main problem, our [blackout curtains vs. sleep masks comparison]({{ '/posts/blackout-curtains-sleep-masks-for-day-sleepers/' | url }}) covers how to handle it.
 
 **Are there blackout curtains for renters with no drill?**
 
