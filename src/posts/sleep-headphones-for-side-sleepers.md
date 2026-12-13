@@ -154,7 +154,7 @@ The main reason a side sleeper might choose earbuds over a headband is that ther
 **Who it isn't right for:** people who don't like anything in their ears, people who need to hear their surroundings clearly at night, people who want active noise cancellation, and anyone who'd rather not charge earbuds regularly.
 
 <div class="cta-box">
-<p><strong>Ozlo Sleepbuds 2</strong> — small, sleep-only earbuds that use masking sounds, with an alarm that plays in your ears and a charging case.</p>
+<p><strong>Ozlo Sleepbuds 2</strong> — small, sleep-focused earbuds that use masking sounds, with an alarm that plays in your ears and a charging case.</p>
 <a href="https://www.amazon.com/s?k=Ozlo+Sleepbuds+2&tag=quietrecover-20" rel="nofollow sponsored" target="_blank">Check Price on Amazon</a>
 </div>
 
