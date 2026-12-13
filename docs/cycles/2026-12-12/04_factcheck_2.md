@@ -41,3 +41,28 @@ Amazon は開いていない(手順どおり)。
 | CozyPhones(薄型スピーカーのヘッドバンド) | https://www.amazon.com/s?k=CozyPhones+sleep+headphones&tag=quietrecover-20 | 薄く平らなスピーカー入りの布ヘッドバンド。有線版と無線版がある | 見つからなければ設計図どおり紹介数を2商品(MUSICOZY と A30)に減らす。有線版しか出なければ「無線版もある」の記述を外す |
 | Soundcore Sleep A30(睡眠用イヤホン) | https://www.amazon.com/s?k=Soundcore+Sleep+A30&tag=quietrecover-20 | 横向き寝向けの小型イヤホン、ノイズ低減(ANC)、アプリ連携。Special 版もある | Special 版しか出なければそのままでよい(記事は両方に触れている)。A30 自体が出なければリンクを外し、earbuds 記事への内部リンクで代える |
 | 一般検索(sleep headband headphones) | https://www.amazon.com/s?k=sleep+headphones+bluetooth+headband&tag=quietrecover-20 | ヘッドバンド型の一覧が出る | ずれがあれば検索語を調整 |
+
+## 再確認(2026-12-13、Ozlo への差し替え後)
+
+対象: src/posts/sleep-headphones-for-side-sleepers.md(Sleep A30 → Ozlo Sleepbuds 2 の差し替え分)。価格は書いていない。Amazon は開いていない。
+情報源: ozlosleep.com(トップ、製品ページ、サポート・ブログの検索結果)、soundcore.com の Sleep A20 ページ。ozlosleep.com の製品ページは 429、Best Buy は応答なしで直接は読めず、検索結果の抜粋で確認。
+
+| # | 主張(ozlo_swap.md の番号) | 判定 | 根拠 | 対応 |
+|---|---|---|---|---|
+| 1 | 睡眠用に設計された小型イヤホン(1) | 確認済み | ozlosleep.com「Designed for sleep first」「Ultra-small」。ブログに「earbuds designed for sleep」 | なし(「sleep-only」とは書いていない) |
+| 2 | 耳から突き出さず低く収まる形(2) | 一部確認(言い回しが違う) | 公式は「Ultra-small. Soft. Low-profile... comfortable in your ear, even on your side」。「突き出さない」は公式にない | 公式の言い回しに合わせて修正 |
+| 3 | ANC ではなくノイズマスキング、一部は物理的に遮る(3, 8) | 確認済み | ozlosleep.com「Soft, consistent sound and a passive seal cover unwanted noise」。Best Buy の商品名に noise masking | なし |
+| 4 | イヤホン内で鳴るアラーム(4) | 確認済み | ozlosleep.com「Private alarm will only wake you up」。Best Buy 商品名「in-ear alarm」 | なし |
+| 5 | 充電ケースで充電(5) | 確認済み | ozlosleep.com サポート「Smart Charging Case」(各イヤホンがケースに磁石で収まり充電) | 「昼間はケースに入れる」は根拠なしのため削り、「a charging case for the earbuds」に。「毎日充電」も「regularly」に弱めた |
+| 6 | 価格帯 premium(6) | 確認済み(相対表現) | レビュー・販売ページで上位価格帯。金額は書いていない | なし |
+| 7 | 機能はアップデートで変わり得る(7) | 対象外(断定回避の注意書き) | - | なし |
+| 8 | 外の音を一部物理的に遮る(8) | 確認済み | 上記 3 の「passive seal」 | なし |
+| 9 | Soundcore Sleep A20 は睡眠用イヤホン、ANC なし | 確認済み | https://www.soundcore.com/products/sleep-a20-sleeping-earbuds(passive、ANC なし、横向き寝向け) | なし |
+| 10 | 比較表 4列目「小型で低く収まる」(A20 を含む列) | 一部確認 | A20 は横向き寝向けと公式にあるが「低く収まる」の表現はない | 「made for side sleepers」に修正 |
+
+集計: 確認済み 7 / 一部確認(言い回し修正)2 / 対象外 1 / 未確認 0 / 誤り 0 / 修正 4 箇所(L144 形の説明、L144 ケースの説明、L156 毎日充電、比較表 L78)
+修正後 `python3 scripts/build_review.py`: error 0 / warn 0(11本)。
+
+人間確認として残すもの
+- Amazon 確認(Ozlo Sleepbuds 2 の検索結果。確認済みと聞いている)
+- Ozlo 公式の製品ページ(ozlosleep.com/products/sleepbuds)を目視で一度確認(今回は読み込み制限で検索抜粋のみ。ケースの電池容量など数字は記事に書いていないので影響は小さい)
