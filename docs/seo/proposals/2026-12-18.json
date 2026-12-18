@@ -1,0 +1,48 @@
+[
+  {
+    "id": "2026-12-18-1",
+    "slug": "white-noise-machines-vs-sound-machines-light-sleepers",
+    "query": "best white noise machine for light sleepers",
+    "reason": "検索語 'best white noise machine for light sleepers'(買う前の探し方の語)が平均10.4位・表示7(gsc_queries 11/17〜12/15)。表示が少なく効果は断定できない。ページ全体は7.1位・表示111で、11/19に改善済み(28日以内ではない)。タイトルと説明文に 'white noise machine' が無く『noise machine』だけなので、検索語の言い回しに寄せる。記事に『結局どれを選ぶか』の短い答えを冒頭に置く段落が無いため、記事内の比較表と各機種の説明だけを根拠にした3文を足す。公開済みの portable-white-noise-machine-athletes-hotel への1文リンクも足す。新しい仕様・数値・体験談は足さない",
+    "changes": [
+      {
+        "file": "src/posts/white-noise-machines-vs-sound-machines-light-sleepers.md",
+        "old": "title: \"Best Noise Machines for Light Sleepers: White Noise vs. Fan vs. Smart Sound Machines Compared\"",
+        "new": "title: \"Best White Noise Machine for Light Sleepers: Fan vs. Digital vs. Smart Compared\""
+      },
+      {
+        "file": "src/posts/white-noise-machines-vs-sound-machines-light-sleepers.md",
+        "old": "description: \"Looking for a noise machine for light sleepers? We compare a mechanical fan, a digital white noise machine, and a smart sound machine — and how to choose the right one for the noises that wake you.\"",
+        "new": "description: \"Looking for the best white noise machine for light sleepers? We compare a mechanical fan, a digital white noise machine, and a smart sound machine, and how to match one to the noises that wake you.\""
+      },
+      {
+        "file": "src/posts/white-noise-machines-vs-sound-machines-light-sleepers.md",
+        "old": "## Which One Should You Buy?\n",
+        "new": "## Which One Should You Buy?\n\nThere isn't one best white noise machine for every light sleeper; it depends on what wakes you. If looping or digital artifacts bother you, a mechanical fan machine avoids them because the sound comes from a real fan. If you want more sound choices for less money than a smart machine, a digital white noise machine covers that. If your trouble also includes winding down or waking up, a smart sound-and-light machine adds features beyond masking noise.\n"
+      },
+      {
+        "file": "src/posts/white-noise-machines-vs-sound-machines-light-sleepers.md",
+        "old": "- **Sensitive to light as well as sound:**",
+        "new": "- **Traveling and sleeping in hotel rooms:** our guide to [portable white noise machines for hotel rooms]({{ '/posts/portable-white-noise-machine-athletes-hotel/' | url }}) compares three battery-powered options we'd consider for away trips.\n- **Sensitive to light as well as sound:**"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-2",
+    "slug": "portable-white-noise-machine-athletes-hotel",
+    "query": "best white noise machine for runners",
+    "reason": "検索語 'best white noise machine for runners' が平均7.7位・表示3(gsc_queries 11/17〜12/15)。表示が3回と少なく効果は断定できない。同じ記事の 'best white noise machine for athletes' は4.3位・表示27で既に上位(11/19に改善済み、28日以内ではない)。記事に『ランナー』『レース遠征』に触れる箇所が無い(grep で0件)ため、説明文に runners を足し、記事内の既存内容(最軽量のRohm・バッテリー・枕元に置かない・アラーム確認)だけで答えるFAQを1つ足す。新しい仕様・数値・体験談・パフォーマンス効果は足さない",
+    "changes": [
+      {
+        "file": "src/posts/portable-white-noise-machine-athletes-hotel.md",
+        "old": "description: \"Looking for a white noise machine for athletes? We compare 3 portable picks for hotel rooms on away trips, plus a hotel sleep kit checklist for tournaments.\"",
+        "new": "description: \"Looking for a white noise machine for athletes or runners? We compare 3 portable picks for hotel rooms on away trips and race weekends, plus a hotel sleep kit checklist.\""
+      },
+      {
+        "file": "src/posts/portable-white-noise-machine-athletes-hotel.md",
+        "old": "**Can I bring a portable white noise machine on a plane?**",
+        "new": "**What is the best white noise machine for runners traveling to a race?**\n\nIt depends on how much you want to pack. Among our three picks, the Yogasleep Rohm is the lightest and simplest, with three sounds and a strap, while the SNOOZ Go 2 offers fan and brown noise for rooms with a humming air unit. Whichever you choose, place it between the bed and the door instead of next to your head, and play your alarm once with the machine running to make sure you can still hear it. We can't say any sound machine will affect your sleep quality or race performance.\n\n**Can I bring a portable white noise machine on a plane?**"
+      }
+    ]
+  }
+]
