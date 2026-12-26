@@ -1341,5 +1341,160 @@
         "new": "**Can I hang blackout curtains in a bedroom without drilling?**\n\nYes. If you already own blackout curtains, a tension rod inside the window frame holds them without screws. The catch is that the rod sits inside the frame, so the curtain can't extend past the window and light tends to come in around the edges. A tension-mount shade or a frame-sealing cover leaves fewer gaps. Check your lease before attaching anything, and if edge light is the main problem, our [blackout curtains vs. sleep masks comparison]({{ '/posts/blackout-curtains-sleep-masks-for-day-sleepers/' | url }}) covers how to handle it.\n\n**Are there blackout curtains for renters with no drill?**"
       }
     ]
+  },
+  {
+    "id": "2026-12-18-1",
+    "slug": "white-noise-machines-vs-sound-machines-light-sleepers",
+    "query": "best white noise machine for light sleepers",
+    "reason": "検索語 'best white noise machine for light sleepers'(買う前の探し方の語)が平均10.4位・表示7(gsc_queries 11/17〜12/15)。表示が少なく効果は断定できない。ページ全体は7.1位・表示111で、11/19に改善済み(28日以内ではない)。タイトルと説明文に 'white noise machine' が無く『noise machine』だけなので、検索語の言い回しに寄せる。記事に『結局どれを選ぶか』の短い答えを冒頭に置く段落が無いため、記事内の比較表と各機種の説明だけを根拠にした3文を足す。公開済みの portable-white-noise-machine-athletes-hotel への1文リンクも足す。新しい仕様・数値・体験談は足さない",
+    "applied_at": "2026-12-26",
+    "before": {
+      "position": 8.4,
+      "impressions": 103,
+      "clicks": 0,
+      "period_end": "2026-12-23"
+    },
+    "changes": [
+      {
+        "file": "src/posts/white-noise-machines-vs-sound-machines-light-sleepers.md",
+        "old": "title: \"Best Noise Machines for Light Sleepers: White Noise vs. Fan vs. Smart Sound Machines Compared\"",
+        "new": "title: \"Best White Noise Machine for Light Sleepers: Fan vs. Digital vs. Smart Compared\""
+      },
+      {
+        "file": "src/posts/white-noise-machines-vs-sound-machines-light-sleepers.md",
+        "old": "description: \"Looking for a noise machine for light sleepers? We compare a mechanical fan, a digital white noise machine, and a smart sound machine — and how to choose the right one for the noises that wake you.\"",
+        "new": "description: \"Looking for the best white noise machine for light sleepers? We compare a mechanical fan, a digital white noise machine, and a smart sound machine, and how to match one to the noises that wake you.\""
+      },
+      {
+        "file": "src/posts/white-noise-machines-vs-sound-machines-light-sleepers.md",
+        "old": "## Which One Should You Buy?\n",
+        "new": "## Which One Should You Buy?\n\nThere isn't one best white noise machine for every light sleeper; it depends on what wakes you. If looping or digital artifacts bother you, a mechanical fan machine avoids them because the sound comes from a real fan. If you want more sound choices for less money than a smart machine, a digital white noise machine covers that. If your trouble also includes winding down or waking up, a smart sound-and-light machine adds features beyond masking noise.\n"
+      },
+      {
+        "file": "src/posts/white-noise-machines-vs-sound-machines-light-sleepers.md",
+        "old": "- **Sensitive to light as well as sound:**",
+        "new": "- **Traveling and sleeping in hotel rooms:** our guide to [portable white noise machines for hotel rooms]({{ '/posts/portable-white-noise-machine-athletes-hotel/' | url }}) compares three battery-powered options we'd consider for away trips.\n- **Sensitive to light as well as sound:**"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-18-2",
+    "slug": "portable-white-noise-machine-athletes-hotel",
+    "query": "best white noise machine for runners",
+    "reason": "検索語 'best white noise machine for runners' が平均7.7位・表示3(gsc_queries 11/17〜12/15)。表示が3回と少なく効果は断定できない。同じ記事の 'best white noise machine for athletes' は4.3位・表示27で既に上位(11/19に改善済み、28日以内ではない)。記事に『ランナー』『レース遠征』に触れる箇所が無い(grep で0件)ため、説明文に runners を足し、記事内の既存内容(最軽量のRohm・バッテリー・枕元に置かない・アラーム確認)だけで答えるFAQを1つ足す。新しい仕様・数値・体験談・パフォーマンス効果は足さない",
+    "applied_at": "2026-12-26",
+    "before": {
+      "position": 5.5,
+      "impressions": 74,
+      "clicks": 0,
+      "period_end": "2026-12-23"
+    },
+    "changes": [
+      {
+        "file": "src/posts/portable-white-noise-machine-athletes-hotel.md",
+        "old": "description: \"Looking for a white noise machine for athletes? We compare 3 portable picks for hotel rooms on away trips, plus a hotel sleep kit checklist for tournaments.\"",
+        "new": "description: \"Looking for a white noise machine for athletes or runners? We compare 3 portable picks for hotel rooms on away trips and race weekends, plus a hotel sleep kit checklist.\""
+      },
+      {
+        "file": "src/posts/portable-white-noise-machine-athletes-hotel.md",
+        "old": "**Can I bring a portable white noise machine on a plane?**",
+        "new": "**What is the best white noise machine for runners traveling to a race?**\n\nIt depends on how much you want to pack. Among our three picks, the Yogasleep Rohm is the lightest and simplest, with three sounds and a strap, while the SNOOZ Go 2 offers fan and brown noise for rooms with a humming air unit. Whichever you choose, place it between the bed and the door instead of next to your head, and play your alarm once with the machine running to make sure you can still hear it. We can't say any sound machine will affect your sleep quality or race performance.\n\n**Can I bring a portable white noise machine on a plane?**"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-1",
+    "slug": "shiatsu-neck-shoulder-massager-desk-tension",
+    "query": "what massager would you recommend for a desk worker with tight shoulders?",
+    "reason": "検索語 'what massager would you recommend for a desk worker with tight shoulders?'(選ぶための語)が平均12.6位・表示7、ページ全体は12.0位・表示17・クリック0(gsc 11/25〜12/23)。前回の改善は10/17。タイトルと説明文に shoulder を入れ、記事内の内容だけで短く答える段落と、公開済みの microwavable-neck-wrap-vs-electric-heating-pad への1文リンクを足す。表示が少なく効果は断定できない",
+    "applied_at": "2026-12-26",
+    "before": {
+      "position": 12,
+      "impressions": 17,
+      "clicks": 0,
+      "period_end": "2026-12-23"
+    },
+    "changes": [
+      {
+        "file": "src/posts/shiatsu-neck-shoulder-massager-desk-tension.md",
+        "old": "title: \"Best Neck Massagers for Desk Workers: Shiatsu Buyer's Guide\"",
+        "new": "title: \"Best Neck and Shoulder Massagers for Desk Workers: Shiatsu Guide\""
+      },
+      {
+        "file": "src/posts/shiatsu-neck-shoulder-massager-desk-tension.md",
+        "old": "description: \"Tight neck from a desk job? Compare kneading shiatsu neck massagers with heat, how they differ from a massage gun, and which fits your setup.\"",
+        "new": "description: \"Tight shoulders from a desk job? Compare shiatsu neck and shoulder massagers with heat, how they differ from a massage gun, and which fits your setup.\""
+      },
+      {
+        "file": "src/posts/shiatsu-neck-shoulder-massager-desk-tension.md",
+        "old": "## Which One Should You Buy?\n",
+        "new": "## Which One Should You Buy?\n\nFor a desk worker with tight shoulders, a kneading shiatsu neck and shoulder massager with heat is the type this guide focuses on, because it's hands-free once it's on and you can use it while you read or watch TV. If the tightness stays in your neck and shoulders, start by looking at the RENPHO; if it spreads to your lower back, the Naipo's back attachment is the reason to choose it instead. Read the doctor guidance above before using one. If you'd rather start with warmth alone, without kneading, our [microwavable neck wrap vs. electric heating pad comparison]({{ '/posts/microwavable-neck-wrap-vs-electric-heating-pad/' | url }}) covers that choice.\n"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-2",
+    "slug": "heated-foot-massagers-nurses-standing-workers",
+    "query": "heated foot massagers for nurses(検索語は非表示のため推定)",
+    "reason": "ページ全体が平均10.4位・表示7・クリック0(gsc_pages 11/25〜12/23)。検索語は非表示のため推定。前回の改善は10/17。タイトルと説明文は主要語を含み内容も合っているので変えない。記事内の比較と各機種の説明だけで答える FAQ を1項目足し、まだリンクの無い公開済みの compression-boots-for-nurses-full-leg-vs-calf への1文リンクを足す。表示が少なく効果は断定できない",
+    "applied_at": "2026-12-26",
+    "before": {
+      "position": 10.4,
+      "impressions": 7,
+      "clicks": 0,
+      "period_end": "2026-12-23"
+    },
+    "changes": [
+      {
+        "file": "src/posts/heated-foot-massagers-nurses-standing-workers.md",
+        "old": "## Which One Should You Buy?\n",
+        "new": "## FAQ\n\n**What is the best heated foot massager for nurses after a long shift?**\n\nIt depends on where the tiredness sits and how your feet fit. Among our three picks, the Nekteck is the compact foot-only design, the Cloud Massage wraps up to the lower calves, and the Comfier covers feet and calves and doubles as an ottoman. Check the listed size range on any of them, and see the doctor guidance above before using one. If your legs bother you more than your feet, our guide to [compression boots for nurses]({{ '/posts/compression-boots-for-nurses-full-leg-vs-calf/' | url }}) compares full-leg boots and calf sleeves.\n\n## Which One Should You Buy?\n"
+      }
+    ]
+  },
+  {
+    "id": "2026-12-26-3",
+    "slug": "white-noise-machine-without-light",
+    "query": "事実の訂正(検索語なし)",
+    "reason": "事実の訂正。Loftie の Blackout Mode とバッテリーの記述が、docs/cycles/2026-12-18/04_factcheck_2.md の公式照合(#10, #12)と合っていない。公式サポートページでは、スヌーズ長押しで画面とナイトライトの両方が消え、短押しでナイトライト切替、Red Mode はアプリで設定。バッテリー時間の食い違いは確認できなかったため記述を削り、時間の数字は書かない。充電・状態ランプは未確認のまま残す",
+    "applied_at": "2026-12-26",
+    "before": {
+      "position": 5,
+      "impressions": 2,
+      "clicks": 0,
+      "period_end": "2026-12-23"
+    },
+    "changes": [
+      {
+        "file": "src/posts/white-noise-machine-without-light.md",
+        "old": "| Loftie Clock | Clock display and night light | Yes, with Blackout Mode | Press and hold snooze to black out the screen; press another button to bring it back | 100+ sounds, including white and brown noise | USB-C with power adapter included; backup battery | Premium | People who want a clock and sound variety but a dark screen at night |",
+        "new": "| Loftie Clock | Clock display and night light | Yes, with Blackout Mode | Press and hold snooze to black out the screen and night light; press another button to bring it back | 100+ sounds, including white and brown noise | USB-C with power adapter included; backup battery | Premium | People who want a clock and sound variety but a dark screen at night |"
+      },
+      {
+        "file": "src/posts/white-noise-machine-without-light.md",
+        "old": "The Loftie Clock is different from the two Dohm machines. It has a screen and a night light, so it isn't a no-light machine out of the box. It's on this list because Loftie built a way to switch the display off. According to Loftie's guide, you press and hold the snooze button to enter Blackout Mode, which turns the screen off, and press another button to bring it back. A single press of snooze turns the night light on or off. Loftie also offers a Red Mode, and its product page describes the clock with \"Zero blue light, zero glow leak. As dark as you want it.\"",
+        "new": "The Loftie Clock is different from the two Dohm machines. It has a screen and a night light, so it isn't a no-light machine out of the box. It's on this list because Loftie built a way to switch the lights off. According to Loftie's support page, you press and hold the snooze button to enter Blackout Mode, which turns off both the screen and the night light, and press another button to bring it back. A short press of snooze turns the night light on or off. Loftie also offers a Red Mode, which you set in the app, and its product page describes the clock with \"Zero blue light, zero glow leak. As dark as you want it.\""
+      },
+      {
+        "file": "src/posts/white-noise-machine-without-light.md",
+        "old": "For sound, Loftie says the clock includes more than 100 sounds, including white noise and brown noise. It comes with a USB-C cable and a power adapter, and it has a backup battery. Loftie's own pages don't agree on how long that battery lasts, so we're not listing a number.",
+        "new": "For sound, Loftie says the clock includes more than 100 sounds, including white noise and brown noise. It comes with a USB-C cable and a power adapter, and it has a backup battery. We're not listing a battery runtime, so check Loftie's support page if that matters to you."
+      },
+      {
+        "file": "src/posts/white-noise-machine-without-light.md",
+        "old": "Two details we couldn't confirm from Loftie's published information: whether the night light also turns off automatically when you enter Blackout Mode, and whether there's any charging or status light. Loftie doesn't say. If either matters to you, plan to turn off the night light separately with the snooze button, and check the manual or ask Loftie before you buy.",
+        "new": "One detail we couldn't confirm from Loftie's published information is whether there's any charging or status light. If that matters to you, check the manual or ask Loftie before you buy."
+      },
+      {
+        "file": "src/posts/white-noise-machine-without-light.md",
+        "old": "- People who want the room dark without doing anything. Blackout Mode takes a button press, and a separate press turns off the night light.",
+        "new": "- People who want the room dark without doing anything. Blackout Mode takes a press and hold of the snooze button."
+      },
+      {
+        "file": "src/posts/white-noise-machine-without-light.md",
+        "old": "**Use the machine's own settings first.** Check the manual for a built-in way to turn lights off. On the Loftie Clock, Blackout Mode (press and hold snooze) turns the display off, a single press of snooze toggles the night light, and Red Mode is another display option Loftie offers. On a Hatch Restore 3, Hatch's quickstart guide says the clock display can be hidden. On a Dohm Nova, the Light button turns the night light on and off. Built-in settings don't involve covering anything, so start there.",
+        "new": "**Use the machine's own settings first.** Check the manual for a built-in way to turn lights off. On the Loftie Clock, Blackout Mode (press and hold snooze) turns off both the display and the night light, a short press of snooze toggles the night light, and Red Mode, set in the app, is another display option Loftie offers. On a Hatch Restore 3, Hatch's quickstart guide says the clock display can be hidden. On a Dohm Nova, the Light button turns the night light on and off. Built-in settings don't involve covering anything, so start there."
+      }
+    ]
   }
 ]

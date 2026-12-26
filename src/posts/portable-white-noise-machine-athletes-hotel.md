@@ -1,12 +1,12 @@
 ---
 layout: post.njk
 title: "Best White Noise Machine for Athletes: 3 Portable Hotel Picks"
-description: "Looking for a white noise machine for athletes? We compare 3 portable picks for hotel rooms on away trips, plus a hotel sleep kit checklist for tournaments."
+description: "Looking for a white noise machine for athletes or runners? We compare 3 portable picks for hotel rooms on away trips and race weekends, plus a hotel sleep kit checklist."
 date: 2026-10-20
 tags: post
 publishAt: "2026-10-20T09:00:00+09:00"
 category: Sleep
-updated: 2026-11-19
+updated: 2026-12-26
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -215,6 +215,10 @@ If you want to see how your sleep on the road compares with home, [our Oura Ring
 **Can a white noise machine help athletes sleep before a game?**
 
 A white noise machine can make sudden hotel noises less noticeable, and some people find that makes it easier to fall asleep in an unfamiliar room. We can't say it will affect your sleep quality or performance.
+
+**What is the best white noise machine for runners traveling to a race?**
+
+It depends on how much you want to pack. Among our three picks, the Yogasleep Rohm is the lightest and simplest, with three sounds and a strap, while the SNOOZ Go 2 offers fan and brown noise for rooms with a humming air unit. Whichever you choose, place it between the bed and the door instead of next to your head, and play your alarm once with the machine running to make sure you can still hear it. We can't say any sound machine will affect your sleep quality or race performance.
 
 **Can I bring a portable white noise machine on a plane?**
 

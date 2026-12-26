@@ -6,7 +6,7 @@ date: 2026-10-11
 tags: post
 publishAt: "2026-10-11T09:00:00+09:00"
 category: Recovery
-updated: 2026-11-01
+updated: 2026-12-26
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -198,6 +198,12 @@ For many shift workers, the hardest part of the day comes right after it ends. Y
 If you work nights and sleep during the day, the rest of that routine matters too. Light is one of the most common obstacles to daytime sleep. Our comparison of [blackout curtains vs. sleep masks for day sleepers]({{ '/posts/blackout-curtains-sleep-masks-for-day-sleepers/' | url }}) covers the options for a darker room.
 
 For the bigger picture of sleep on a rotating or overnight schedule, [our magnesium glycinate guide for shift workers]({{ '/posts/magnesium-glycinate-sleep-shift-workers/' | url }}) looks at another piece some shift workers consider, along with the basics of a consistent wind-down. Neither is a substitute for the other, and either one is optional. Choose what fits your routine.
+
+## FAQ
+
+**What is the best heated foot massager for nurses after a long shift?**
+
+It depends on where the tiredness sits and how your feet fit. Among our three picks, the Nekteck is the compact foot-only design, the Cloud Massage wraps up to the lower calves, and the Comfier covers feet and calves and doubles as an ottoman. Check the listed size range on any of them, and see the doctor guidance above before using one. If your legs bother you more than your feet, our guide to [compression boots for nurses]({{ '/posts/compression-boots-for-nurses-full-leg-vs-calf/' | url }}) compares full-leg boots and calf sleeves.
 
 ## Which One Should You Buy?
 

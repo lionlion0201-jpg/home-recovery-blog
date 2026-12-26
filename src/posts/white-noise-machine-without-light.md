@@ -6,7 +6,7 @@ date: 2026-11-06
 tags: post
 publishAt: "2026-11-06T09:00:00+09:00"
 category: Sleep
-updated: 2026-12-05
+updated: 2026-12-26
 ---
 
 *Disclosure: This post contains affiliate links. If you purchase through one of them, we may earn a commission at no extra cost to you. This article is for general informational purposes only and is not a substitute for medical advice.*
@@ -54,7 +54,7 @@ If the manufacturer doesn't say, treat it as unknown rather than as "no light."
 |---|---|---|---|---|---|---|---|
 | Yogasleep Dohm Classic | Yogasleep says "No screens or blue light"; no night light listed in its comparison chart | Nothing to switch off, per the manufacturer's description | Not needed | Real fan, 2 speeds; volume and tone adjusted by twisting the cap and collar | Plugs into a 120V outlet (U.S. and Canada) | Mid-range | People who want fan sound and nothing to manage |
 | Yogasleep Dohm Uno | Yogasleep says "No Apps. No Screens."; no night light listed | Nothing to switch off, per the manufacturer's description | Not needed | Real fan, 1 speed; tone and volume adjusted by twisting the cap and collar | 120V outlet, 6-foot cord | Budget | A simpler, lower-cost fan machine |
-| Loftie Clock | Clock display and night light | Yes, with Blackout Mode | Press and hold snooze to black out the screen; press another button to bring it back | 100+ sounds, including white and brown noise | USB-C with power adapter included; backup battery | Premium | People who want a clock and sound variety but a dark screen at night |
+| Loftie Clock | Clock display and night light | Yes, with Blackout Mode | Press and hold snooze to black out the screen and night light; press another button to bring it back | 100+ sounds, including white and brown noise | USB-C with power adapter included; backup battery | Premium | People who want a clock and sound variety but a dark screen at night |
 
 <div class="cta-box">
 <p><strong>The three picks for a dark bedroom:</strong></p>
@@ -113,18 +113,18 @@ As with the Classic, Yogasleep's page doesn't mention an indicator light either 
 
 **What it's for:** people who want a bedside clock and a wide choice of sounds, but also want the option of a dark nightstand.
 
-The Loftie Clock is different from the two Dohm machines. It has a screen and a night light, so it isn't a no-light machine out of the box. It's on this list because Loftie built a way to switch the display off. According to Loftie's guide, you press and hold the snooze button to enter Blackout Mode, which turns the screen off, and press another button to bring it back. A single press of snooze turns the night light on or off. Loftie also offers a Red Mode, and its product page describes the clock with "Zero blue light, zero glow leak. As dark as you want it."
+The Loftie Clock is different from the two Dohm machines. It has a screen and a night light, so it isn't a no-light machine out of the box. It's on this list because Loftie built a way to switch the lights off. According to Loftie's support page, you press and hold the snooze button to enter Blackout Mode, which turns off both the screen and the night light, and press another button to bring it back. A short press of snooze turns the night light on or off. Loftie also offers a Red Mode, which you set in the app, and its product page describes the clock with "Zero blue light, zero glow leak. As dark as you want it."
 
-For sound, Loftie says the clock includes more than 100 sounds, including white noise and brown noise. It comes with a USB-C cable and a power adapter, and it has a backup battery. Loftie's own pages don't agree on how long that battery lasts, so we're not listing a number.
+For sound, Loftie says the clock includes more than 100 sounds, including white noise and brown noise. It comes with a USB-C cable and a power adapter, and it has a backup battery. We're not listing a battery runtime, so check Loftie's support page if that matters to you.
 
-Two details we couldn't confirm from Loftie's published information: whether the night light also turns off automatically when you enter Blackout Mode, and whether there's any charging or status light. Loftie doesn't say. If either matters to you, plan to turn off the night light separately with the snooze button, and check the manual or ask Loftie before you buy.
+One detail we couldn't confirm from Loftie's published information is whether there's any charging or status light. If that matters to you, check the manual or ask Loftie before you buy.
 
 One more thing to know: when we checked on October 31, 2026, the Loftie Clock's customer rating on Amazon was noticeably lower than the two Dohm models'. Read through the recent reviews on the listing before you decide.
 
 **Who it may not suit:**
 
 - Anyone on a tight budget. It's the premium pick here.
-- People who want the room dark without doing anything. Blackout Mode takes a button press, and a separate press turns off the night light.
+- People who want the room dark without doing anything. Blackout Mode takes a press and hold of the snooze button.
 - Anyone who needs certainty about a charging light. Loftie doesn't say whether one exists.
 - People who prefer a real fan sound to digital audio.
 
@@ -149,7 +149,7 @@ We also looked at these, based on manufacturer specifications and published prod
 
 ## How to Cut the Glow From Any Sound Machine
 
-**Use the machine's own settings first.** Check the manual for a built-in way to turn lights off. On the Loftie Clock, Blackout Mode (press and hold snooze) turns the display off, a single press of snooze toggles the night light, and Red Mode is another display option Loftie offers. On a Hatch Restore 3, Hatch's quickstart guide says the clock display can be hidden. On a Dohm Nova, the Light button turns the night light on and off. Built-in settings don't involve covering anything, so start there.
+**Use the machine's own settings first.** Check the manual for a built-in way to turn lights off. On the Loftie Clock, Blackout Mode (press and hold snooze) turns off both the display and the night light, a short press of snooze toggles the night light, and Red Mode, set in the app, is another display option Loftie offers. On a Hatch Restore 3, Hatch's quickstart guide says the clock display can be hidden. On a Dohm Nova, the Light button turns the night light on and off. Built-in settings don't involve covering anything, so start there.
 
 **Move it out of your line of sight.** Placement can make a big difference:
 
